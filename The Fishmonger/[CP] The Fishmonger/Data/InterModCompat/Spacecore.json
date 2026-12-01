@@ -82,6 +82,7 @@
 				"{{ModId}}_SpawnMonsters1": {
 					"Id": "{{ModId}}_SpawnMonsters_DeepSea",
 					"Trigger": "DayStarted",
+					"Condition": "!IS_EVENT",
 					"MarkActionApplied": false,
 					"Actions": [
 						"spacechase0.SpaceCore_TriggerSpawnGroup {{ModId}}_MonsterSpawnGroup1 {{ModId}}_DeepSea_Aorta 5,19,12,7/13,26,8,8/27,14,6,13/47,15,6,9",
@@ -428,37 +429,44 @@
 							"SpawnableIds": [
 								{
 									"Weight": 0.3,
-									"Value": "{{ModID}}_Monster_DuggyKidneyStone"
+									"Value": "{{ModID}}_Monster_DuggyKidneyStone",
+									"Condition": "RANDOM 0.5"
 								},
 								{
 									"Weight": 0.3,
-									"Value": "{{ModId}}_Monster_DustSpiritEye"
+									"Value": "{{ModId}}_Monster_DustSpiritEye",
+									"Condition": "RANDOM 0.5"
 								},
 								{
 									"Weight": 0.3,
-									"Value": "{{ModId}}_Monster_GolemOvergrown"
+									"Value": "{{ModId}}_Monster_GolemOvergrown",
+									"Condition": "RANDOM 0.5"
 								},
 								{
 									"Weight": 0.3,
-									"Value": "{{ModId}}_Monster_RockCrabDeepSea"
+									"Value": "{{ModId}}_Monster_RockCrabDeepSea",
+									"Condition": "RANDOM 0.5"
 								},
 								{
 									"Weight": 0.3,
-									"Value": "{{ModId}}_Monster_SkeletonMageMerfolk"
+									"Value": "{{ModId}}_Monster_SkeletonMageMerfolk",
+									"Condition": "RANDOM 0.5"
 								},
 								{
 									"Weight": 0.3,
-									"Value": "{{ModId}}_Monster_SkeletonMerfolk"
+									"Value": "{{ModId}}_Monster_SkeletonMerfolk",
+									"Condition": "RANDOM 0.5"
 								},
 							],
-							"Minimum": 10,
-							"Maximum": 30
+							"Minimum": 2,
+							"Maximum": 10
 						},
 						{
 							"SpawnableIds": [
 								{
 									"Weight": 1,
-									"Value": "{{ModID}}_Monster_RoyalSerpentEel"
+									"Value": "{{ModID}}_Monster_RoyalSerpentEel",
+									"Condition": "RANDOM 0.5"
 								},
 							],
 							"Minimum": 0,

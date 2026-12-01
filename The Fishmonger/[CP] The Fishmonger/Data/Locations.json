@@ -1708,33 +1708,6 @@
 					"MusicContext": "Default",
 					"MusicIgnoredInRain": true,
 				},
-				//==============================================================================================
-				//==== ANGLERGUY HOME ==========================================================================
-				//==============================================================================================
-				"{{ModId}}_LostIsland_Intermission": {
-					"DisplayName": "{{i18n:Locations.Intermission}}",
-					"CreateOnLoad": {
-						"MapPath": "Maps/{{ModID}}_LostIsland_Intermission",
-					},
-					"DefaultArrivalTile": {
-						"X": 22,
-						"Y": 28
-					},
-					"ExcludeFromNpcPathfinding": true,
-					"ArtifactSpots": [],
-					"FishAreas": {},
-					"Fish": [],
-					"Forage": [],
-					"Music": [
-						{
-                            "Id": "{{ModId}}_LostIslandMusic",
-                            "Track": "submarine_song",
-						}
-					],
-					"MusicDefault": null,
-					"MusicContext": "Default",
-					"MusicIgnoredInRain": true,
-				},
 				
 				//==============================================================================================
 				//==== WARP ROOM ===============================================================================
