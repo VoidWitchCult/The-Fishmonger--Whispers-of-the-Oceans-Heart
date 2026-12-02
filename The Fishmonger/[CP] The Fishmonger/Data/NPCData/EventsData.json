@@ -2854,14 +2854,14 @@
 		pause 300/
 		
 		temporaryAnimatedSprite Maps\\VWCF_LostIsland_Underwater_TAS 0 0 112 128 500 4 1000 28 22 false false 25 0 1 0 0 0/
-		/skippable/
+		skippable/
 		viewport 10 20 clamp true/
 		pause 400/
 		speak {{ModID}}_SeaDudeBarnabas \"{{i18n:Event.DeepSeaFight.AreYouSure}}\"/
 		/question fork0 \"#{{i18n:Event.DeepSeaFight.ForkAnswerNo}}#{{i18n:Event.DeepSeaFight.ForkAnswerYes}}\"/fork NoFight/
 		pause 600/
 		
-		
+		unskippable/
 		speak {{ModID}}_SeaDudeBarnabas \"{{i18n:Event.DeepSeaFight.YouReady}}\"/
 		pause 800/
 		faceDirection {{ModID}}_SeaDudeBarnabas 1/
@@ -3010,7 +3010,7 @@
 		showFrame {{ModID}}_SeaDudeBarnabas 4 false/
 		pause 300/
 		shake {{ModID}}_SeaDudeBarnabas 200/
-		pause 600/
+		pause 1600/
 		screenshake 10 2/
 		screenFlash 5/
 		playSound Cowboy_monsterDie/
@@ -3051,15 +3051,20 @@
 		emote farmer 32/
 		pause 1000/
 		
-		animate {{ModID}}_SeaDudeBarnabas false false 100 56 56 56 60 60 60 64 64/
-		pause 10/
+
+		showFrame {{ModID}}_SeaDudeBarnabas 56/
+		pause 100/
+		showFrame {{ModID}}_SeaDudeBarnabas 60/
+		pause 100/
 		showFrame {{ModID}}_SeaDudeBarnabas 64/
+		playSound qi_shop/
+		pause 50/
 		temporaryAnimatedSprite Maps\\VWCF_LostIsland_Underwater_TAS 0 144 16 16 100 4 99999 19 24 false false 25 0 1 0 0 0/
 		pause 400/
 		emote farmer 40/
 		pause 1200/
 		
-		question null {{i18n:Event.DeepSeaFight.AttackQuestion}}#{{i18n:Event.DeepSeaFight.Attack1}}#{{i18n:Event.DeepSeaFight.Attack2}}/
+		/question null \"{{i18n: Event.DeepSeaFight.AttackQuestion}}#{{i18n: Event.DeepSeaFight.Attack1}}#{{i18n: Event.DeepSeaFight.Attack2}}\"/
 		animate farmer false false 100 30 30 31 31 32 32 33 33 34 34 35 35/
 		pause 1000/
 		stopAnimation farmer/
@@ -3067,18 +3072,19 @@
 		temporaryAnimatedSprite Maps\\VWCF_LostIsland_Underwater_TAS 160 160 16 16 100 13 99999 20 18 false false 25 0 1 0 0 0/
 		pause 50/
 		temporaryAnimatedSprite Maps\\VWCF_LostIsland_Underwater_TAS 160 160 16 16 100 13 99999 21 29 false true 25 0 1 0 0 0/
-		pause 200/
+		pause 600/
 		removeSprite 20 18/
 		pause 10/
 		removeSprite 21 29/
 		playSound flameSpellHit/
-		pause 300/
+		pause 800/
 		removeSprite 20 18/
 		pause 200/
 		emote farmer 16/
 		pause 1200/
+		message \"{{i18n:Event.DeepSeaFight.Determination}}\"/
 		
-		question null {{i18n:Event.DeepSeaFight.AttackQuestion}}#{{i18n:Event.DeepSeaFight.Attack1}}#{{i18n:Event.DeepSeaFight.Attack2}}/
+		/question null \"{{i18n: Event.DeepSeaFight.AttackQuestion}}#{{i18n: Event.DeepSeaFight.Attack1}}#{{i18n: Event.DeepSeaFight.Attack2}}\"/
 		animate farmer false false 100 30 30 31 31 32 32 33 33 34 34 35 35/
 		pause 1000/
 		stopAnimation farmer/
@@ -3086,18 +3092,19 @@
 		temporaryAnimatedSprite Maps\\VWCF_LostIsland_Underwater_TAS 160 160 16 16 100 13 99999 24 31 false false 25 0 1 0 0 0/
 		pause 50/
 		temporaryAnimatedSprite Maps\\VWCF_LostIsland_Underwater_TAS 160 160 16 16 100 13 99999 25 33 false true 25 0 1 0 0 0/
-		pause 200/
+		pause 600/
 		removeSprite 25 33/
 		pause 10/
 		removeSprite 24 31/
 		playSound flameSpellHit/
-		pause 300/
+		pause 800/
 		removeSprite 20 18/
 		pause 200/
 		emote farmer 16/
 		pause 1200/
+		message \"{{i18n:Event.DeepSeaFight.Determination2}}\"/
 		
-		question null {{i18n:Event.DeepSeaFight.AttackQuestion}}#{{i18n:Event.DeepSeaFight.Attack1}}#{{i18n:Event.DeepSeaFight.Attack2}}/
+		/question null \"{{i18n: Event.DeepSeaFight.AttackQuestion}}#{{i18n: Event.DeepSeaFight.Attack1}}#{{i18n: Event.DeepSeaFight.Attack2}}\"/
 		animate farmer false false 100 30 30 31 31 32 32 33 33 34 34 35 35/
 		pause 1000/
 		stopAnimation farmer/
@@ -3110,7 +3117,7 @@
 		temporaryAnimatedSprite Maps\\VWCF_LostIsland_Underwater_TAS 160 160 16 16 100 13 99999 22 25 false false 25 0 1 0 0 0/
 		pause 50/
 		temporaryAnimatedSprite Maps\\VWCF_LostIsland_Underwater_TAS 160 160 16 16 100 13 99999 23 27 false true 25 0 1 0 0 0/
-		pause 200/
+		pause 500/
 		removeSprite 22 25/
 		pause 10/
 		removeSprite 23 27/
@@ -3122,12 +3129,13 @@
 		pause 400/
 		speak {{ModID}}_SeaDudeBarnabas \"{{i18n:Event.DeepSeaFight.ThatsIt}}\"/
 		
-		pause 300/
+		pause 800/
 		removeSprite 24 15/
 		removeSprite 24 31/
 		pause 600/
 		emote farmer 16/
 		pause 1200/
+		
 		
 		emote {{ModID}}_SeaDudeBarnabas 40/
 		pause 1000/
@@ -3165,8 +3173,10 @@
 		emote farmer 12/
 		pause 1000/
 		speak {{ModID}}_SeaDudeBarnabas \"{{i18n:Event.DeepSeaFight.IGetIt}}\"/
+		pause 800/
+		message \"{{i18n:Event.DeepSeaFight.Conclusion}}\"/
 		
-		pause 10000/
+		pause 1000/
 		globalFade/viewport -1000 -1000/
 		pause 600/end warpOut
 		",

@@ -487,6 +487,9 @@
 	"Event.DeepSeaFight.Wow": "Wow...@. I knew you were strong but I am deeply impressed.$1#$b#Heh, I knew I could count on you!",
 	"Event.DeepSeaFight.FromNowOn": "..hm...looking at the state everything is in...#$b#...@. Make sure to rest well. I don't want you to collapse.",
 	"Event.DeepSeaFight.IGetIt": "Haha, I get it. I will rest too.$1#$b#...mhm, after I've taken a break I will clean up the rest here. It'll probably take the night for things to finally take effect after so long. Why don't you come back tomorrow?#$b#I think the waters will look much nicer by then.$1",
+	"Event.DeepSeaFight.Determination": "You think about everyone you've met on the island and feel something surge inside of you...",
+	"Event.DeepSeaFight.Determination2": "...somehow...you find the strength to push on. One last time...",
+	"Event.DeepSeaFight.Conclusion": "You and Barnabas agree to take it easy and rest. Tomorrow everything will look much brighter...",
 	
 	// GAMAYUN SPECIAL ORDER EVENT START 
 	"Event.GamayunSpecialOrderStart.HeyThere": "Greetings, @. One sees you are curious about this room.#$b#However, one has nothing to show.",
