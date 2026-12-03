@@ -2852,7 +2852,6 @@
 		-1000 -1000/
 		farmer 4 20 1 {{ModID}}_SeaDudeBarnabas 6 20 3/
 		pause 300/
-		
 		temporaryAnimatedSprite Maps\\VWCF_LostIsland_Underwater_TAS 0 0 112 128 500 4 1000 28 22 false false 25 0 1 0 0 0/
 		skippable/
 		viewport 10 20 clamp true/
@@ -2860,7 +2859,6 @@
 		speak {{ModID}}_SeaDudeBarnabas \"{{i18n:Event.DeepSeaFight.AreYouSure}}\"/
 		/question fork0 \"#{{i18n:Event.DeepSeaFight.ForkAnswerNo}}#{{i18n:Event.DeepSeaFight.ForkAnswerYes}}\"/fork NoFight/
 		pause 600/
-		
 		unskippable/
 		speak {{ModID}}_SeaDudeBarnabas \"{{i18n:Event.DeepSeaFight.YouReady}}\"/
 		pause 800/
@@ -2869,7 +2867,6 @@
 		emote farmer 40/
 		pause 100/
 		speak {{ModID}}_SeaDudeBarnabas \"{{i18n:Event.DeepSeaFight.OverThere}}\"/
-		
 		pause 200/
 		playSound thunder/
 		screenFlash 5/
@@ -2883,7 +2880,6 @@
 		jump farmer 4/
 		emote {{ModID}}_SeaDudeBarnabas 12/
 		pause 1200/
-		
 		temporaryAnimatedSprite LooseSprites\\Cursors 359 1437 14 14 999999 1 999999 29 29 false false 28 0.01667 1 0 0 0.3 motion -0.7 0.6/
 		temporaryAnimatedSprite LooseSprites\\Cursors 359 1437 14 14 999999 1 999999 27 26 false false 28 0.01667 1 0 0 0.3 motion -0.7 0.6/
 		temporaryAnimatedSprite LooseSprites\\Cursors 359 1437 14 14 999999 1 999999 26 29 false false 28 0.01667 1 0 0 0.3 motion -0.7 0.6/
@@ -2891,7 +2887,6 @@
 		temporaryAnimatedSprite LooseSprites\\Cursors 359 1437 14 14 999999 1 999999 32 28 false false 28 0.01667 1 0 0 0.3 motion -0.7 0.6/
 		temporaryAnimatedSprite LooseSprites\\Cursors 359 1437 14 14 999999 1 999999 28 31 false false 28 0.01667 1 0 0 0.3 motion -0.7 0.6/
 		temporaryAnimatedSprite LooseSprites\\Cursors 359 1437 14 14 999999 1 999999 29 22 false false 28 0.01667 1 0 0 0.3 motion -0.7 0.6/
-		
 		textAboveHead {{ModID}}_SeaDudeBarnabas \"{{i18n:Event.DeepSeaFight.UhOh}}\"/
 		pause 200/
 		jump {{ModID}}_SeaDudeBarnabas 2/
@@ -2909,22 +2904,17 @@
 		pause 200/
 		temporaryAnimatedSprite Maps\\VWCF_LostIsland_Underwater_TAS 64 128 32 48 500 2 20000 7 18 false false 25 0 1 0 0 0/
 		pause 400/
-		
 		playSound fireball/
-		
 		temporaryAnimatedSprite Maps\\VWCF_LostIsland_Underwater_TAS 0 128 16 16 100 4 999999 24 23 false false 28 0.00667 1 0 0 0 motion -10 -1.5/
 		temporaryAnimatedSprite Maps\\VWCF_LostIsland_Underwater_TAS 0 128 16 16 100 4 999999 26 26 false false 28 0 1 0 0 0 motion -10 -1.5/
 		temporaryAnimatedSprite Maps\\VWCF_LostIsland_Underwater_TAS 0 128 16 16 100 4 999999 25 29 false false 28 0 1 0 0 0 motion -10 1.5/
 		temporaryAnimatedSprite Maps\\VWCF_LostIsland_Underwater_TAS 0 128 16 16 100 4 999999 27 31 false false 28 0 1 0 0 0 motion -10 1.5/
-		
 		pause 1200/
 		playSound flameSpellHit/
 		removeSprite 24 23/
-		
 		pause 800/
 		removeSprite 7 18/
 		showFrame {{ModID}}_SeaDudeBarnabas 4/
-		
 		speak {{ModID}}_SeaDudeBarnabas \"{{i18n:Event.DeepSeaFight.Close}}\"/
 		pause 400/
 		emote farmer 28/
@@ -2942,7 +2932,6 @@
 		advancedMove {{ModID}}_SeaDudeBarnabas false 12 0 0 5 1 10/
 		advancedMove farmer false 10 0 0 5 1 10/
 		waitForAllStationary/
-		
 		screenshake 10 2/
 		pause 600/
 		textAboveHead {{ModID}}_SeaDudeBarnabas \"{{i18n:Event.DeepSeaFight.Ugh2}}\"/
@@ -2954,7 +2943,6 @@
 		pause 20/
 		faceDirection {{ModID}}_SeaDudeBarnabas 1/
 		speak {{ModID}}_SeaDudeBarnabas \"{{i18n:Event.DeepSeaFight.ItsFineOK}}\"/
-		
 		speak {{ModID}}_SeaDudeBarnabas \"{{i18n:Event.DeepSeaFight.Explanation}}\"/
 		pause 400/
 		faceDirection {{ModID}}_SeaDudeBarnabas 3/
@@ -3025,7 +3013,6 @@
 		temporaryAnimatedSprite Maps\\VWCF_LostIsland_Underwater_TAS 128 128 32 64 99999 1 99999 20 18 false false 25 0 1 0 0 0/
 		temporaryAnimatedSprite Maps\\VWCF_LostIsland_Underwater_TAS 128 128 32 64 99999 1 99999 22 25 false false 25 0 1 0 0 0/
 		temporaryAnimatedSprite Maps\\VWCF_LostIsland_Underwater_TAS 128 128 32 64 99999 1 99999 24 31 false false 25 0 1 0 0 0/
-		
 		playSound thunder_small/
 		pause 600/
 		speak {{ModID}}_SeaDudeBarnabas \"{{i18n:Event.DeepSeaFight.ThisWasFast}}\"/
@@ -3050,8 +3037,6 @@
 		pause 700/
 		emote farmer 32/
 		pause 1000/
-		
-
 		showFrame {{ModID}}_SeaDudeBarnabas 56/
 		pause 100/
 		showFrame {{ModID}}_SeaDudeBarnabas 60/
@@ -3063,7 +3048,6 @@
 		pause 400/
 		emote farmer 40/
 		pause 1200/
-		
 		/question null \"{{i18n: Event.DeepSeaFight.AttackQuestion}}#{{i18n: Event.DeepSeaFight.Attack1}}#{{i18n: Event.DeepSeaFight.Attack2}}\"/
 		animate farmer false false 100 30 30 31 31 32 32 33 33 34 34 35 35/
 		pause 1000/
@@ -3083,7 +3067,6 @@
 		emote farmer 16/
 		pause 1200/
 		message \"{{i18n:Event.DeepSeaFight.Determination}}\"/
-		
 		/question null \"{{i18n: Event.DeepSeaFight.AttackQuestion}}#{{i18n: Event.DeepSeaFight.Attack1}}#{{i18n: Event.DeepSeaFight.Attack2}}\"/
 		animate farmer false false 100 30 30 31 31 32 32 33 33 34 34 35 35/
 		pause 1000/
@@ -3103,7 +3086,6 @@
 		emote farmer 16/
 		pause 1200/
 		message \"{{i18n:Event.DeepSeaFight.Determination2}}\"/
-		
 		/question null \"{{i18n: Event.DeepSeaFight.AttackQuestion}}#{{i18n: Event.DeepSeaFight.Attack1}}#{{i18n: Event.DeepSeaFight.Attack2}}\"/
 		animate farmer false false 100 30 30 31 31 32 32 33 33 34 34 35 35/
 		pause 1000/
@@ -3128,21 +3110,17 @@
 		playSound flameSpellHit/
 		pause 400/
 		speak {{ModID}}_SeaDudeBarnabas \"{{i18n:Event.DeepSeaFight.ThatsIt}}\"/
-		
 		pause 800/
 		removeSprite 24 15/
 		removeSprite 24 31/
 		pause 600/
 		emote farmer 16/
 		pause 1200/
-		
-		
 		emote {{ModID}}_SeaDudeBarnabas 40/
 		pause 1000/
 		playSound flameSpellHit/
 		pause 600/
 		removeSprite 19 24/
-		
 		temporaryAnimatedSprite Maps\\VWCF_LostIsland_Underwater_TAS 160 128 32 32 100 5 99999 29 24 false false 25 0 1 0 0 0/
 		playSound moss_cut/
 		pause 100/
@@ -3175,7 +3153,6 @@
 		speak {{ModID}}_SeaDudeBarnabas \"{{i18n:Event.DeepSeaFight.IGetIt}}\"/
 		pause 800/
 		message \"{{i18n:Event.DeepSeaFight.Conclusion}}\"/
-		
 		pause 1000/
 		globalFade/viewport -1000 -1000/
 		pause 600/end warpOut
@@ -3523,4 +3500,19 @@ Emotes:
 60- blush
 
 quickQuestion QUESTIONHEADER #{{i18n:Event.EVENTNAME.QQ1}}#{{i18n:Event.EVENTNAME.QQ2}}(break)speak {{ModID}}_NPCID \"{{i18n:Event.EVENTNAME.QReply}}\"(break)speak {{ModID}}_NPCID \"{{i18n:Event.EVENTNAME.QReply2}}\"/
+
+//TAS TEMPLATE
+temporaryAnimatedSprite texture <x> <y> <width> <height> intervall frames loops <tilespawn x> <tilespawn y> flicker flip <sort tile Y> <alpha fade> scale scalechange rotation rotationchange etc
+
+//TAS SWORD SWING ATTACK
+temporaryAnimatedSprite Maps\\VWCF_LostIsland_Underwater_TAS 160 128 32 32 100 5 99999 <x> <y> false false 25 0 1 0 0 0/
+
+//TAS BLINKING STAR MAGIC
+temporaryAnimatedSprite Maps\\VWCF_LostIsland_Underwater_TAS 160 160 16 16100 13 99999 <x> <y> false false 25 0 1 0 0 0/
+
+//TAS BLINKING STAR MAGIC FLIPPED
+temporaryAnimatedSprite Maps\\VWCF_LostIsland_Underwater_TAS 160 160 16 16 100 13 99999 <x> <y> false true 25 0 1 0 0 0/
+
+//TAS BARNABAS ATTACK ORB
+temporaryAnimatedSprite Maps\\VWCF_LostIsland_Underwater_TAS 0 144 16 16 100 4 99999 <x> <y> false false 25 0 1 0 0 0/
 */

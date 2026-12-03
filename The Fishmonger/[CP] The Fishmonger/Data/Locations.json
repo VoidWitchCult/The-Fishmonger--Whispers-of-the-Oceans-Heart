@@ -2334,6 +2334,14 @@
 				"HasFlag|contains={{ModId}}_LibrarySOFinishedFlag": "true",
 			}
 		},
+		{
+			"Action": "EditMap",
+			"Target": "Maps/{{ModID}}_LostIsland_ForsakenCove",
+			"FromFile": "assets/Maps/{{ModID}}_LostIsland_ForsakenCove_PostEvent.tmx",
+			"When": {
+				"HasSeenEvent |contains=VoidWitchCult.CP.TheFishmongerNPC_DeepSeaUnderwaterFight": "true",
+			}
+		},
 		
 		//==============================================================================================
 		//==== FISH ON VANILLA MAPS=====================================================================

@@ -23,6 +23,7 @@
                 // Events
                 "{{ModID}}_MermaidsAreCoolOK": "{{i18n:Mail.MermaidsAreCoolOK}}[letterbg Mods\\{{ModID}}\\FMLetterBG 0]%item id (O)162 1%%[#]{{i18n:Mail.MermaidsAreCoolOK.Title}}",
                 "{{ModID}}_TroubledMind": "{{i18n:Mail.TroubledMind}}[letterbg Mods\\{{ModID}}\\FMLetterBG 0][#]{{i18n:Mail.TroubledMind.Title}}",
+				"{{ModID}}_LastLetter": "{{i18n:Mail.LastLetter}}[letterbg Mods\\{{ModID}}\\FMLetterBG 2][#]{{i18n:Mail.LastLetter.Title}}",
 				
 				//Achievements
 				"{{ModID}}_BirdieIsHappy": "{{i18n:Mail.BirdieIsHappy}}[letterbg Mods\\{{ModID}}\\FMLetterBG 0]%item id (O)279 1%%[#]{{i18n:Mail.BirdieIsHappy.Title}}",
