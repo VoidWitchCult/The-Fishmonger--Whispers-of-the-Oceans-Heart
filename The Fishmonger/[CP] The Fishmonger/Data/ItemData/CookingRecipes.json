@@ -50,6 +50,11 @@
 				"{{ModID}}_Smokedfishpate": "SmokedFish 1/1 1/{{ModID}}_Smokedfishpate/none/{{i18n:Smokedfishpate.Name}}",
 				"{{ModID}}_Cioppino": "256 1 -4 1 348 1 /1 1/{{ModID}}_Cioppino/none/{{i18n:Cioppino.Name}}",
 				"{{ModID}}_MushroomDustedHalibut": "708 1 404 1 432 1/1 1/{{ModID}}_MushroomDustedHalibut/none/{{i18n:MushroomDustedHalibut.Name}}",
+				"{{ModID}}_BarnabasRoast": "{{ModID}}_DeepSeaAngler 1 {{ModID}}_CrystallineBerries 2 {{ModID}}_MermaidsDelight 1/1 1/{{ModID}}_BarnabasRoast/none/{{i18n:BarnabasRoast.Name}}",
+				"{{ModID}}_DeepSeaFernSalad": "{{ModID}}_BiColoredSeaGrass 2 259 2 419 1/1 1/{{ModID}}_DeepSeaFernSalad/f {{ModID}}_BraidedMermaidCecilia 8/{{i18n:DeepSeaFernSalad.Name}}",
+				"{{ModID}}_SeaweedSalad": "152 5 419 1/1 1/{{ModID}}_SeaweedSalad/f {{ModID}}_BraidedMermaidCecilia 4/{{i18n:SeaweedSalad.Name}}",
+				"{{ModID}}_SeafoodBoil": "719 1 372 1 720 1 715 1 718 1/1 1/{{ModID}}_SeafoodBoil/f {{ModID}}_RedHeadMermanRagna 4/{{i18n:SeafoodBoil.Name}}",
+				"{{ModID}}_FishRollsWithRoe": "-4 1 447 1/1 1/{{ModID}}_FishRollsWithRoe/f {{ModID}}_MermaidDancerEsme 4/{{i18n:FishRollsWithRoe.Name}}",
 			}
 		},
 	]

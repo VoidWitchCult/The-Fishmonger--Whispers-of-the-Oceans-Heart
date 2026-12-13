@@ -40,7 +40,7 @@
 	"Event.Willy4Hearts.NiceEvening": "Nice evening we have, don't you agree? $1",
 	"Event.Willy4Hearts.ConstanceMention": "Ye know, now that you've been on Ginger Island you've probably run into her by now, ay? $2#$b#...there's another Boat docked at Ginger Island...",
 	"Event.Willy4Hearts.SisterReveal": "Ah...it's just...$2#$b#...$2#$b#...she's my sister, ye know? ...we're not on speaking terms but I still worry about her sometimes. The Island is usually a pretty calm place but there are some dangers lurking around.$2",
-	"Event.Willy4Hearts.WeWereYoung": "...oh, when we were young we were inseparable.$1#$b#She was a lil wild child and I had to be on my toes all the time to try and outrun her before she did something silly again.$1#$b#...there was a time thought were she had a fight with Pops and I was a fool and didn't side with her. He said she was too young to go out onto the sea at bad weather but she insisted she could handle it and ran off with a paddle boat.$2",
+	"Event.Willy4Hearts.WeWereYoung": "...oh, when we were young we were inseparable.$1#$b#She was a lil wild child and I had to be on my toes all the time to try and outrun her before she did something silly again.$1#$b#...there was a time though were she had a fight with Pops and I was a fool and didn't side with her. He said she was too young to go out onto the sea at bad weather but she insisted she could handle it and ran off with a paddle boat.$2",
 	"Event.Willy4Hearts.RunningOff": "I agreed with Pops back then which probably caused her to run off to begin with. So I set out to find her but she was gone already.$2#$b#...the wind was picking up and the rain got heavier and I was getting more and more worried. Pops too went out to look for her and it was only then when I realized that she took the boat. Without thinking I got one on my own to get after her but-...$2",
 	"Event.Willy4Hearts.Found": "...well. I did find her in the end. She was completely drenched and passed out in the boat which was oddly convenient back at the pier, tied tightly to it to not float away.#$b#Later on she kept on insisting that a mermaid saved her. Even when Pops grounded her she seemed unfazed and stared onto the sea for hours in hopes of spotting a mermaid.$1",
 	"Event.Willy4Hearts.MermaidSandwich": "Heh, there was a time she kept on trying to lure out the mermaid with a tuna sandwich, dangling it down under the pier thinking they might be hiding under there to observe us.",
@@ -527,4 +527,9 @@
 	"Event.MomTroubles.Cecilia": "Hoho, I see you're running around like a headless chicken again.$1#$b#Why not ask us for some help?",
 	"Event.MomTroubles.Amalthea": "Mhm, to be honest I was just out and about wondering what to do while Melia was busy...seems like this is a call for action.",
 	"Event.MomTroubles.Amalthea1": "Mom powers activate!",
+	
+	"Event.PlasterFun.Hello": "Hey, @! Good to see you!$1#$b#I was just processing some material for an art project.#$b#Would you like to see?",
+	"Event.PlasterFun.Explanation": "The island got some nice forage laying around that can be used to create something new.#$b#Depending for what it is for you can grind it, soak it....there's a lot of uses!#$b#In this case...I've grounded these pearls into a powder so I can mix them with some ground limestone to create plaster.",
+	"Event.PlasterFun.BoneMillMachineRecipe": "Here, I'll write it down for you how you can grind it.#$b#%Barnabas gives you a paper with some instructions for the bone mill.",
+	"Event.PlasterFun.CraftingStationRecipe": "Oh! I will also give you instructions for a nifty workbench where you can easily process your plaster to create some nice decorations!#$b#You're handed another paper with instructions to make a crafting station.",
 }

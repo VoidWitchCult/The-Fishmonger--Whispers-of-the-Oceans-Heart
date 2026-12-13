@@ -37,7 +37,7 @@
           "AnimalId": "{{ModId}}_Ferret_{{L@Name}}",
           "LocationId": "{{L@HomeLoc}}",
           "DisplayName": "{{i18n:Ferret.{{L@Name}}.DisplayName}}",
-          //"PortraitTexture": "{{ModId}}_Ferret_{{L@Name}}_portrait",
+          "PortraitTexture": "{{ModId}}_Ferret_{{L@Name}}_portrait",
           "PetMessage": [
             "{{i18n:Ferret.Sound.Squeak1}}"
           ],

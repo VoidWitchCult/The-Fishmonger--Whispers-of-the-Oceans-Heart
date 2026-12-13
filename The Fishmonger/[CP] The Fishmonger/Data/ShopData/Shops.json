@@ -234,7 +234,7 @@
                             "Name": "{{ModID}}_TheFishmonger"
 						},
 						{
-							"ClosedMessage": "{{i18n:TheFishmonger.ShopDialogue.FishmongerShopClosed}}",
+							"ClosedMessage": "{{i18n:TheFishmonger.ShopDialogue.ShopClosed}}",
 							"Id": "VoidWitchCult.CP.TheFishmongerNPCShop_TheFishmonger-ClosedOwner",
 							"Name": "AnyOrNone"
 						},

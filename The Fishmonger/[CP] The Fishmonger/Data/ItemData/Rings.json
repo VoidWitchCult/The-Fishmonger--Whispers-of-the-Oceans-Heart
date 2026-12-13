@@ -1,0 +1,51 @@
+{
+    "Changes": [
+        {
+			"LogName": "Object data",
+            "Action": "EditData",
+            "Target": "Data/Objects",
+            "Entries": {
+				"{{ModId}}_FlowerRing": {
+					"Name": "{{ModId}}_FlowerRing",
+					"Displayname": "{{i18n:FlowerRing.Name}}",
+					"Description": "{{i18n:FlowerRing.Description}}",
+					"Type": "Ring",
+					"Category": 0,
+					"Price": 5000,
+					"Texture": "Mods\\{{ModID}}\\vww_fishmonger_rings",
+					"SpriteIndex": 0,
+					
+				}
+			}
+		},
+		{
+            "LogName": "Ring Buffs",
+            "Action": "EditData",
+            "Target": "Data/Buffs",
+            "Entries": {
+                "{{ModId}}_FlowerRingBuff": {
+                    "DisplayName": "{{i18n:FlowerRingBuff.Name}}",
+                    "Description": "{{i18n:FlowerRingBuffDesc.Description}}",
+                    "Duration": -2,
+                    "IconTexture": "Mods\\{{ModID}}\\vww_fishmonger_bufficons",
+                    "IconSpriteIndex": 8,
+                    "Effects": {
+                        "LuckLevel": 3.0,
+                        "Defense": 3.0,
+                        "Speed": 2.0
+					},
+					"ActionsOnApply": ["mushymato.MMAP_CritterRandom 1.0 Butterfly T 1"]
+				}
+			}
+		},
+		{
+			"Action": "EditData",
+			"Target": "spacechase0.SpaceCore/WearableData",
+			"Entries": {
+				"(O){{ModId}}_FlowerRing": {
+					"BuffIdToApply": "{{ModId}}_FlowerRingBuff"
+				},
+			}
+		}	
+		]
+		}

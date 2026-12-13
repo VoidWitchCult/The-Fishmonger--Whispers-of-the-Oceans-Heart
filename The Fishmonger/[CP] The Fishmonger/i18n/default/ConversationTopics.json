@@ -141,4 +141,7 @@
 	
 	// DEEPSEA UNLOCK TOTEMS
 	"DeepSeaUnlockTotemCT.Barnabas": "Ah, hey there!$1#$b#Hm? Oh, you uh, went all the way down there, huh?#$b#......$7#$b#Well, alright...if you're really up to the task...those pillars are the seal I've mentioned.#$b#It's really dangerous what lies beyond, so...only undo it if you're really sure that you want to do this with me, okay?$7#$b#The seals are set up so that one one pillar can be freed one at a time.",
+	
+	//BARNABAS
+	"BarnabasRoastCT.Barnabas": "Oh! Great to see you, @!$1#$b#It's been such a big journey until now...thanks again for helping me out.#$b#I promised you my roast and here it is! Be careful to not eat too much at once, heh.#$action AddItem (O){{ModID}}_BarnabasRoast",
 }

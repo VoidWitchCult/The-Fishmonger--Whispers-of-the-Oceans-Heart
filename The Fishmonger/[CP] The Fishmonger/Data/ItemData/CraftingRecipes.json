@@ -18,6 +18,8 @@
 				"{{ModID}}_LostIslandTotem": "{{ModID}}_MermaidHardwood 50 {{ModID}}_scallure 5 {{ModID}}_OceanFlaxCloth 5/Home/(O){{ModID}}_LostIslandTotem/true/none/{{i18n:LostIslandTotem.Name}}",
 				"{{ModID}}_prismaticgemfruitseeds": "{{ModId}}_Painite 1 {{ModId}}_LushForestine 1 {{ModId}}_Chalcanthite 1 {{ModId}}_OpalizedAmmonite 1/Home/{{ModID}}_prismaticgemfruitseeds/false/none/{{i18n:prismaticgemfruit.Name}}",
 				"{{ModID}}_SpecialFlowerBouquet": "{{ModID}}_bloodstainedrose 5 {{ModID}}_halcyonflower 5 {{ModID}}_petrichor 5 {{ModID}}_scallure 5 {{ModID}}_sunsetrose 5/Home/{{ModID}}_SpecialFlowerBouquet/false/none/{{i18n:SpecialFlowerBouquet.Name}}",
+				
+				"{{ModID}}_BarnabasCraftingStation": "{{ModID}}_MermaidWood 20 {{ModId}}_OceanFlaxCloth 5 {{ModID}}_MermaidHardwood 10/Home/{{ModID}}_BarnabasCraftingStation/false/none/{{i18n:BarnabasCraftingStation.Name}}",
 			}
 		}
 	]

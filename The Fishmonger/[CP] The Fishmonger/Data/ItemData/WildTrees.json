@@ -147,6 +147,85 @@
 						"UIInfoSuite.ExtendedData/DisplayName": "{{i18n:MermaidTree2}}"
 					}
 				},
+				"{{ModId}}_MagicCoconuttree": {
+					"Textures": [
+						{
+							"Season": "spring",
+							"Texture": "Mods\\{{ModID}}\\MagicCoconuttree"
+						},
+						{
+							"Season": "summer",
+							"Texture": "Mods\\{{ModID}}\\MagicCoconuttree"
+						},
+						{
+							"Season": "fall",
+							"Texture": "Mods\\{{ModID}}\\MagicCoconuttree"
+						},
+						{
+							"Season": "winter",
+							"Texture": "Mods\\{{ModID}}\\MagicCoconuttree"
+						},
+					],
+					"SeedItemID": "{{ModId}}_MagicCoconut",
+					"SeedPlantable": true,
+					"GrowthChance": 0.2,
+					"FertilizedGrowthChance": 0.6,
+					"SeedSpreadChance": 0.15,
+					"SeedOnShakeChance": 0.05,
+					"SeedOnChopChance": 0.5625,
+					"DropWoodOnChop": false,
+					"DropHardwoodOnLumberChop": false,
+					"IsLeafy": true,
+					"IsLeafyInWinter": true,
+					"GrowsInWinter": true,
+					"IsStumpDuringWinter": false,
+					"AllowWoodpeckers": true,
+					"UseAlternateSpriteWhenSeedReady": true,
+					"UseAlternateSpriteWhenNotShaken": true,
+					"ChopItems": [
+						{
+							"MinSize": "Tree",
+							"ForStump": false,
+							"Chance": 1,
+							"Id": "{{ModId}}_MermaidWood",
+							"ItemId": "{{ModId}}_MermaidWood",
+							"MinStack": 7,
+							"MaxStack": 18,
+						},
+						{
+							"MinSize": "Tree",
+							"ForStump": false,
+							"Chance": 0.3,
+							"Id": "{{ModId}}_MermaidTreeSap",
+							"ItemId": "{{ModId}}_MermaidTreeSap",
+							"MinStack": 4,
+						},
+					],
+					"TapItems": [
+						{
+							"Chance": 1.0,
+							"DaysUntilReady": 8,
+							"Id": "{{ModId}}_MermaidTears",
+							"ItemId": "{{ModId}}_MermaidTears",
+							"MinStack": 5,
+							"MaxStack": 10,
+						}
+					],
+					"ShakeItems": [
+						{
+							"Chance": 1.0,
+							"DaysUntilReady": 3,
+							"Id": "{{ModId}}_MagicCoconut",
+							"ItemId": "{{ModId}}_MagicCoconut",
+							"MinStack": 1,
+							"MaxStack": 1,
+						}
+					],
+					"GrowsMoss": true,
+					"CustomFields": {
+						"UIInfoSuite.ExtendedData/DisplayName": "{{i18n:MagicCoconutTree}}"
+					}
+				},
 			},  
 		},
 		//==============================================================================================
@@ -161,6 +240,11 @@
 			"Action": "Load",
 			"Target": "Mods/{{ModID}}/mermaidtree2",
 			"FromFile": "assets/items/vww_fishmonger_mermaidtree_2.png"
+		},
+		{
+			"Action": "Load",
+			"Target": "Mods/{{ModID}}/MagicCoconuttree",
+			"FromFile": "assets/items/vww_fishmonger_palmtree.png"
 		}
 	]
 }

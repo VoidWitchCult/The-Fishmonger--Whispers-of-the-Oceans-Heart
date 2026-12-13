@@ -2811,7 +2811,7 @@
 			},
 		},
 		{
-			"LogName": "Fishmonger - Barnabas Underwater start event",
+			"LogName": "Fishmonger - Barnabas Underwater Continue event",
 			"Action": "EditData",
 			"Target": "Data/Events/{{ModId}}_DeepSea_RightVentricle",
 			"Entries": {
@@ -3154,7 +3154,7 @@
 		pause 800/
 		message \"{{i18n:Event.DeepSeaFight.Conclusion}}\"/
 		pause 1000/
-		globalFade/viewport -1000 -1000/
+		globalFade/viewport -1000 -1000/addConversationTopic {{ModID}}_BarnabasRoastCT 50/
 		pause 600/end warpOut
 		",
 		"NoFight": "
@@ -3474,6 +3474,70 @@
 				"
 			},
 		},
+		{
+			"LogName": "Fishmonger - Barnabas introduces Farmer to plaster",
+			"Action": "EditData",
+			"Target": "Data/Events/{{ModID}}_LostIsland_NorthernCliffs",
+			"Entries": {
+				"{{ModID}}_PlasterFun/SawEvent {{ModID}}_Constance6Hearts/Friendship {{ModID}}_SeaDudeBarnabas 2000": "
+				sappypiano/
+				-1000 -1000/
+				farmer 25 29 0 {{ModID}}_SeaDudeBarnabas 29 17 1/
+				temporaryAnimatedSprite Maps\\VWCF_LostIsland_Underwater_TAS 0 160 16 32 99999 2 99999 30 16 false false 10000 0 1 0 0 0/
+				animate {{ModID}}_SeaDudeBarnabas true true 500 36 37/
+				addCraftingRecipe {{ModID}}_BarnabasCraftingStation/
+				skippable/
+				viewport 28 20 true/
+				move farmer 0 -7 0/
+				pause 400/
+				emote farmer 8/
+				pause 1200/
+				emote {{ModID}}_SeaDudeBarnabas 16/
+				pause 800/
+				stopAnimation {{ModID}}_SeaDudeBarnabas/
+				pause 400/
+				faceDirection {{ModID}}_SeaDudeBarnabas 2/
+				pause 200/
+				move farmer 0 -3 0/
+				pause 10/
+				move farmer 4 0 0/
+				pause 10/
+				move farmer 0 -1 0/
+				emote {{ModID}}_SeaDudeBarnabas 20/
+				pause 800/
+				speak {{ModID}}_SeaDudeBarnabas \"{{i18n:Event.PlasterFun.Hello}}\"/
+				pause 200/
+				jump farmer 2/
+				pause 400/
+				speak {{ModID}}_SeaDudeBarnabas \"{{i18n:Event.PlasterFun.Explanation}}\"/
+				pause 600/
+				emote farmer 32/
+				pause 600/
+				speak {{ModID}}_SeaDudeBarnabas \"{{i18n:Event.PlasterFun.BoneMillMachineRecipe}}\"/
+				pause 500/
+				playSound moss_cut/
+				addObject 28 17 {{ModID}}_PinkMermaidScalePowder 25/
+				pause 500/
+				jump farmer 2/
+				emote {{ModID}}_SeaDudeBarnabas 32/
+				removeObject 28 17/
+				pause 400/
+				playSound moss_cut/
+				addObject 28 17 {{ModID}}_PinkPlasterStardrop 25/
+				pause 500/
+				emote farmer 16/
+				pause 600/
+				speak {{ModID}}_SeaDudeBarnabas \"{{i18n:Event.PlasterFun.CraftingStationRecipe}}\"/
+				pause 400/
+				removeObject 28 17/
+				emote farmer 32/
+				pause 400/
+				emote {{ModID}}_SeaDudeBarnabas 20/
+				pause 800/
+				globalFade/viewport -1000 -1000/pause 600/end
+				"
+			}
+		}
 	]
 	
 }
@@ -3508,7 +3572,7 @@ temporaryAnimatedSprite texture <x> <y> <width> <height> intervall frames loops 
 temporaryAnimatedSprite Maps\\VWCF_LostIsland_Underwater_TAS 160 128 32 32 100 5 99999 <x> <y> false false 25 0 1 0 0 0/
 
 //TAS BLINKING STAR MAGIC
-temporaryAnimatedSprite Maps\\VWCF_LostIsland_Underwater_TAS 160 160 16 16100 13 99999 <x> <y> false false 25 0 1 0 0 0/
+temporaryAnimatedSprite Maps\\VWCF_LostIsland_Underwater_TAS 160 160 16 16 100 13 99999 <x> <y> false false 25 0 1 0 0 0/
 
 //TAS BLINKING STAR MAGIC FLIPPED
 temporaryAnimatedSprite Maps\\VWCF_LostIsland_Underwater_TAS 160 160 16 16 100 13 99999 <x> <y> false true 25 0 1 0 0 0/

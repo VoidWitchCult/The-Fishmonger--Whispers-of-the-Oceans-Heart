@@ -197,6 +197,23 @@
 						"joja_prime_banned"
 					]
 				},
+				"{{ModID}}_BarnabasCraftingStation": {
+                    "Name": "{{ModID}}_BarnabasCraftingStation",
+                    "DisplayName": "{{i18n:BarnabasCraftingStation.Name}}",
+                    "Description": "{{i18n:BarnabasCraftingStation.Description}}",
+                    "Price": 500,
+                    "Fragility": 0,
+                    "CanBePlacedOutdoors": true,
+				    "CanBePlacedIndoors": true,
+                    "IsLamp": false,
+                    "Texture": "Mods\\{{ModID}}\\BigCraftables",
+                    "SpriteIndex": 10,
+					"ContextTags": [
+                        "color_brown",
+						"VWC_fishonger_item",
+						"joja_prime_banned"
+					]
+				},
 			}
 		}, 
 	]

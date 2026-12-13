@@ -1,0 +1,2311 @@
+{
+	"Changes": [
+		//==============================================================================================
+		//==== ADDS NEW OBJECT TO CLOTH RULE ===========================================================
+		//==============================================================================================
+		{
+			"Action": "EditData",
+			"Target": "Data/Machines",
+			"TargetField": [
+				"(BC)17",
+				"OutputRules"
+			],
+			"Entries": {
+				"{{ModID}}_OceanFlaxCloth": {
+					"Id": "{{ModID}}_OceanFlaxCloth",
+					"Triggers": [
+						{
+							"RequiredItemId": "(O){{ModID}}_oceanflax",
+							"RequiredCount": 5
+						}
+					],
+					"OutputItem": [
+						{
+							"ItemId": "{{ModID}}_OceanFlaxCloth",
+							"CopyQuality": true,
+							"StackModifiers": [
+								{
+									"Id": "DoubleQuality",
+									"Condition": "ANY \"ITEM_QUALITY Input 1 1, RANDOM 0.15\" \"ITEM_QUALITY Input 2 2, RANDOM 0.5\" \"ITEM_QUALITY Input 4 4, RANDOM 1\"",
+									"Modification": "Multiply",
+									"Amount": 2.0,
+									"RandomAmount": null
+								}
+							],
+						}
+					],
+					"MinutesUntilReady": 240
+				},
+				//==============================================================================================
+				//==== ADDS NEW TRASH TO CLOTH RULE ============================================================
+				//==============================================================================================
+				"{{ModID}}_Cloth": {
+					"Id": "{{ModID}}_Cloth",
+					"Triggers": [
+						{
+							"RequiredItemId": "(O){{ModID}}_wornouthat",
+							"RequiredCount": 5
+						}
+					],
+					"OutputItem": [
+						{
+							"ItemId": "(O)428",
+							"CopyQuality": true,
+							"StackModifiers": [
+								{
+									"Id": "DoubleQuality",
+									"Condition": "ANY \"ITEM_QUALITY Input 1 1, RANDOM 0.15\" \"ITEM_QUALITY Input 2 2, RANDOM 0.5\" \"ITEM_QUALITY Input 4 4, RANDOM 1\"",
+									"Modification": "Multiply",
+									"Amount": 2.0,
+									"RandomAmount": null
+								}
+							],
+						}
+					],
+					"MinutesUntilReady": 240
+				}
+			}
+		},
+		//==============================================================================================
+		//==== ADDS NEW BONE MILL RULE =================================================================
+		//==============================================================================================
+		{
+			"Action": "EditData",
+			"Target": "Data/Machines",
+			"TargetField": ["(BC)90", "OutputRules"],
+			"Entries": {
+				"{{ModId}}_PinkScalesToPowder": {
+					"Id": "{{ModId}}_PinkScalesToPowder",
+					"Triggers": [
+						{
+							"Id": "{{ModId}}_PinkScalesInput",
+							"Trigger": "ItemPlacedInMachine",
+							"RequiredItemId": "(O){{ModID}}_PinkMermaidScale",
+							"RequiredCount": 1,
+						},
+					],
+					"OutputItem": [
+						{
+							"Id": "{{ModId}}_PinkMermaidScalePowder",
+							"ItemId": "(O){{ModID}}_PinkMermaidScalePowder",
+							"MinStack": 1,
+						},
+					],
+					"DaysUntilReady": 1,
+				},
+				"{{ModId}}_SunsetScalesToPowder": {
+					"Id": "{{ModId}}_SunsetScalesToPowder",
+					"Triggers": [
+						{
+							"Id": "{{ModId}}_SunsetScalesInput",
+							"Trigger": "ItemPlacedInMachine",
+							"RequiredItemId": "(O){{ModID}}_SunsetMermaidScale",
+							"RequiredCount": 1,
+						},
+					],
+					"OutputItem": [
+						{
+							"Id": "{{ModId}}_SunsetMermaidScalePowder",
+							"ItemId": "(O){{ModID}}_SunsetMermaidScalePowder",
+							"MinStack": 1,
+						},
+					],
+					"DaysUntilReady": 1,
+				},
+				"{{ModId}}_MossyScalesToPowder": {
+					"Id": "{{ModId}}_MossyScalesToPowder",
+					"Triggers": [
+						{
+							"Id": "{{ModId}}_MossyScalesInput",
+							"Trigger": "ItemPlacedInMachine",
+							"RequiredItemId": "(O){{ModID}}_MossyMermaidScale",
+							"RequiredCount": 1,
+						},
+					],
+					"OutputItem": [
+						{
+							"Id": "{{ModId}}_MossyMermaidScalePowder",
+							"ItemId": "(O){{ModID}}_MossyMermaidScalePowder",
+							"MinStack": 1,
+						},
+					],
+					"DaysUntilReady": 1,
+				},
+				"{{ModId}}_SummerScalesToPowder": {
+					"Id": "{{ModId}}_SummerScalesToPowder",
+					"Triggers": [
+						{
+							"Id": "{{ModId}}_SummerScalesInput",
+							"Trigger": "ItemPlacedInMachine",
+							"RequiredItemId": "(O){{ModID}}_SummerMermaidScale",
+							"RequiredCount": 1,
+						},
+					],
+					"OutputItem": [
+						{
+							"Id": "{{ModId}}_SummerMermaidScalePowder",
+							"ItemId": "(O){{ModID}}_SummerMermaidScalePowder",
+							"MinStack": 1,
+						},
+					],
+					"DaysUntilReady": 1,
+				},
+				"{{ModId}}_CharcoalScalesToPowder": {
+					"Id": "{{ModId}}_CharcoalScalesToPowder",
+					"Triggers": [
+						{
+							"Id": "{{ModId}}_CharcoalScalesInput",
+							"Trigger": "ItemPlacedInMachine",
+							"RequiredItemId": "(O){{ModID}}_CharcoalMermaidScale",
+							"RequiredCount": 1,
+						},
+					],
+					"OutputItem": [
+						{
+							"Id": "{{ModId}}_CharcoalMermaidScalePowder",
+							"ItemId": "(O){{ModID}}_CharcoalMermaidScalePowder",
+							"MinStack": 1,
+						},
+					],
+					"DaysUntilReady": 1,
+				},
+				"{{ModId}}_FrostScalesToPowder": {
+					"Id": "{{ModId}}_FrostScalesToPowder",
+					"Triggers": [
+						{
+							"Id": "{{ModId}}_FrostScalesInput",
+							"Trigger": "ItemPlacedInMachine",
+							"RequiredItemId": "(O){{ModID}}_FrostMermaidScale",
+							"RequiredCount": 1,
+						},
+					],
+					"OutputItem": [
+						{
+							"Id": "{{ModId}}_FrostMermaidScalePowder",
+							"ItemId": "(O){{ModID}}_FrostMermaidScalePowder",
+							"MinStack": 1,
+						},
+					],
+					"DaysUntilReady": 1,
+				},
+				"{{ModId}}_PowderGreenPearlsToPowder": {
+					"Id": "{{ModId}}_PowderGreenPearlsToPowder",
+					"Triggers": [
+						{
+							"Id": "{{ModId}}_PowderGreenPearlsInput",
+							"Trigger": "ItemPlacedInMachine",
+							"RequiredItemId": "(O){{ModID}}_PowderGreenPearl",
+							"RequiredCount": 1,
+						},
+					],
+					"OutputItem": [
+						{
+							"Id": "{{ModId}}_PowderGreenPearlPowder",
+							"ItemId": "(O){{ModID}}_PowderGreenPearlPowder",
+							"MinStack": 1,
+						},
+					],
+					"DaysUntilReady": 1,
+				},
+				"{{ModId}}_PowderBluePearlsToPowder": {
+					"Id": "{{ModId}}_PowderBluePearlsToPowder",
+					"Triggers": [
+						{
+							"Id": "{{ModId}}_PowderBluePearlsInput",
+							"Trigger": "ItemPlacedInMachine",
+							"RequiredItemId": "(O){{ModID}}_PowderBluePearl",
+							"RequiredCount": 1,
+						},
+					],
+					"OutputItem": [
+						{
+							"Id": "{{ModId}}_PowderBluePearlPowder",
+							"ItemId": "(O){{ModID}}_PowderBluePearlPowder",
+							"MinStack": 1,
+						},
+					],
+					"DaysUntilReady": 1,
+				},
+				"{{ModId}}_PowderOrangePearlsToPowder": {
+					"Id": "{{ModId}}_PowderOrangePearlsToPowder",
+					"Triggers": [
+						{
+							"Id": "{{ModId}}_PowderOrangePearlsInput",
+							"Trigger": "ItemPlacedInMachine",
+							"RequiredItemId": "(O){{ModID}}_PowderOrangePearl",
+							"RequiredCount": 1,
+						},
+					],
+					"OutputItem": [
+						{
+							"Id": "{{ModId}}_PowderOrangePearlPowder",
+							"ItemId": "(O){{ModID}}_PowderOrangePearlPowder",
+							"MinStack": 1,
+						},
+					],
+					"DaysUntilReady": 1,
+				},
+				"{{ModId}}_PowderPinkPearlsToPowder": {
+					"Id": "{{ModId}}_PowderPinkPearlsToPowder",
+					"Triggers": [
+						{
+							"Id": "{{ModId}}_PowderPinkPearlsInput",
+							"Trigger": "ItemPlacedInMachine",
+							"RequiredItemId": "(O){{ModID}}_PowderPinkPearl",
+							"RequiredCount": 1,
+						},
+					],
+					"OutputItem": [
+						{
+							"Id": "{{ModId}}_PowderPinkPearlPowder",
+							"ItemId": "(O){{ModID}}_PowderPinkPearlPowder",
+							"MinStack": 1,
+						},
+					],
+					"MinutesUntilReady": 240,
+					"DaysUntilReady": -1,
+				},
+				"{{ModId}}_LimestoneToPowder": {
+					"Id": "{{ModId}}_LimestoneToPowder",
+					"Triggers": [
+						{
+							"Id": "{{ModId}}_LimestoneInput",
+							"Trigger": "ItemPlacedInMachine",
+							"RequiredItemId": "(O)571",
+							"RequiredCount": 1,
+						},
+					],
+					"OutputItem": [
+						{
+							"Id": "{{ModId}}_LimestonePowder",
+							"ItemId": "(O){{ModID}}_LimestonePowder",
+							"MinStack": 1,
+						},
+					],
+					"MinutesUntilReady": 240,
+					"DaysUntilReady": -1,
+				},
+			},
+			"When": {
+				"HasSeenEvent |contains=VoidWitchCult.CP.TheFishmongerNPC_PlasterFun": true
+			}
+		},
+		//---
+		{
+			"Action": "EditData",
+			"Target": "Data/Machines",
+			"Entries": {
+				"(BC){{ModId}}_BarnabasCraftingStation": {
+					"OutputRules": [
+						{
+							"Id": "{{ModId}}_PinkPlasterToFish",
+							"Triggers": [
+								{
+									"Id": "{{ModId}}_PinkPlasterToFishInput",
+									"Trigger": "ItemPlacedInMachine",
+									"RequiredItemId": "(O){{ModId}}_PinkMermaidScalePowder",
+									"RequiredCount": 5,
+									"Condition": "DAY_OF_MONTH 1 2 3"
+								},
+							],
+							"OutputItem": [
+								{
+									"Id": "{{ModId}}_PinkPlasterToFishOutput",
+									"ItemId": "(O){{ModId}}_PinkPlasterFish",
+									"MinStack": 1,
+								},
+							],
+							"MinutesUntilReady": 600,
+						},
+						{
+							"Id": "{{ModId}}_PinkPlasterToShroom",
+							"Triggers": [
+								{
+									"Id": "{{ModId}}_PinkPlasterToShroomInput",
+									"Trigger": "ItemPlacedInMachine",
+									"RequiredItemId": "(O){{ModId}}_PinkMermaidScalePowder",
+									"RequiredCount": 5,
+									"Condition": "DAY_OF_MONTH 4 5 6"
+								},
+							],
+							"OutputItem": [
+								{
+									"Id": "{{ModId}}_PinkPlasterToShroomOutput",
+									"ItemId": "(O){{ModId}}_PinkPlasterShroom",
+									"MinStack": 1,
+								},
+							],
+							"MinutesUntilReady": 600,
+						},
+						{
+							"Id": "{{ModId}}_PinkPlasterToMoon",
+							"Triggers": [
+								{
+									"Id": "{{ModId}}_PinkPlasterToMoonInput",
+									"Trigger": "ItemPlacedInMachine",
+									"RequiredItemId": "(O){{ModId}}_PinkMermaidScalePowder",
+									"RequiredCount": 5,
+									"Condition": "DAY_OF_MONTH 7 8 9"
+								},
+							],
+							"OutputItem": [
+								{
+									"Id": "{{ModId}}_PinkPlasterToMoonOutput",
+									"ItemId": "(O){{ModId}}_PinkPlasterMoon",
+									"MinStack": 1,
+								},
+							],
+							"MinutesUntilReady": 600,
+						},
+						{
+							"Id": "{{ModId}}_PinkPlasterToKey",
+							"Triggers": [
+								{
+									"Id": "{{ModId}}_PinkPlasterToKeyInput",
+									"Trigger": "ItemPlacedInMachine",
+									"RequiredItemId": "(O){{ModId}}_PinkMermaidScalePowder",
+									"RequiredCount": 5,
+									"Condition": "DAY_OF_MONTH 10 11 12"
+								},
+							],
+							"OutputItem": [
+								{
+									"Id": "{{ModId}}_PinkPlasterToKeyOutput",
+									"ItemId": "(O){{ModId}}_PinkPlasterKey",
+									"MinStack": 1,
+								},
+							],
+							"MinutesUntilReady": 600,
+						},
+						{
+							"Id": "{{ModId}}_PinkPlasterToStardrop",
+							"Triggers": [
+								{
+									"Id": "{{ModId}}_PinkPlasterToStardropInput",
+									"Trigger": "ItemPlacedInMachine",
+									"RequiredItemId": "(O){{ModId}}_PinkMermaidScalePowder",
+									"RequiredCount": 5,
+									"Condition": "DAY_OF_MONTH 13 14 15"
+								},
+							],
+							"OutputItem": [
+								{
+									"Id": "{{ModId}}_PinkPlasterToStardropOutput",
+									"ItemId": "(O){{ModId}}_PinkPlasterStardrop",
+									"MinStack": 1,
+								},
+							],
+							"MinutesUntilReady": 600,
+						},
+						{
+							"Id": "{{ModId}}_PinkPlasterToMug",
+							"Triggers": [
+								{
+									"Id": "{{ModId}}_PinkPlasterToMugInput",
+									"Trigger": "ItemPlacedInMachine",
+									"RequiredItemId": "(O){{ModId}}_PinkMermaidScalePowder",
+									"RequiredCount": 5,
+									"Condition": "DAY_OF_MONTH 16 17 18"
+								},
+							],
+							"OutputItem": [
+								{
+									"Id": "{{ModId}}_PinkPlasterToMugOutput",
+									"ItemId": "(O){{ModId}}_PinkPlasterMug",
+									"MinStack": 1,
+								},
+							],
+							"MinutesUntilReady": 600,
+						},
+						{
+							"Id": "{{ModId}}_PinkPlasterToClover",
+							"Triggers": [
+								{
+									"Id": "{{ModId}}_PinkPlasterToCloverInput",
+									"Trigger": "ItemPlacedInMachine",
+									"RequiredItemId": "(O){{ModId}}_PinkMermaidScalePowder",
+									"RequiredCount": 5,
+									"Condition": "DAY_OF_MONTH 19 20 21"
+								},
+							],
+							"OutputItem": [
+								{
+									"Id": "{{ModId}}_PinkPlasterToCloverOutput",
+									"ItemId": "(O){{ModId}}_PinkPlasterClover",
+									"MinStack": 1,
+								},
+							],
+							"MinutesUntilReady": 600,
+						},
+						{
+							"Id": "{{ModId}}_PinkPlasterToDagger",
+							"Triggers": [
+								{
+									"Id": "{{ModId}}_PinkPlasterToDaggerInput",
+									"Trigger": "ItemPlacedInMachine",
+									"RequiredItemId": "(O){{ModId}}_PinkMermaidScalePowder",
+									"RequiredCount": 5,
+									"Condition": "DAY_OF_MONTH 22 23 24"
+								},
+							],
+							"OutputItem": [
+								{
+									"Id": "{{ModId}}_PinkPlasterToDaggerOutput",
+									"ItemId": "(O){{ModId}}_PinkPlasterDagger",
+									"MinStack": 1,
+								},
+							],
+							"MinutesUntilReady": 600,
+						},
+						{
+							"Id": "{{ModId}}_PinkPlasterToNautilusShell",
+							"Triggers": [
+								{
+									"Id": "{{ModId}}_PinkPlasterToNautilusShellInput",
+									"Trigger": "ItemPlacedInMachine",
+									"RequiredItemId": "(O){{ModId}}_PinkMermaidScalePowder",
+									"RequiredCount": 5,
+									"Condition": "DAY_OF_MONTH 25 26"
+								},
+							],
+							"OutputItem": [
+								{
+									"Id": "{{ModId}}_PinkPlasterToNautilusShellOutput",
+									"ItemId": "(O){{ModId}}_PinkPlasterNautilusShell",
+									"MinStack": 1,
+								},
+							],
+							"MinutesUntilReady": 600,
+						},
+						{
+							"Id": "{{ModId}}_PinkPlasterToVase",
+							"Triggers": [
+								{
+									"Id": "{{ModId}}_PinkPlasterToVaseInput",
+									"Trigger": "ItemPlacedInMachine",
+									"RequiredItemId": "(O){{ModId}}_PinkMermaidScalePowder",
+									"RequiredCount": 5,
+									"Condition": "DAY_OF_MONTH 27 28"
+								},
+							],
+							"OutputItem": [
+								{
+									"Id": "{{ModId}}_PinkPlasterToVaseOutput",
+									"ItemId": "(O){{ModId}}_PinkPlasterVase",
+									"MinStack": 1,
+								},
+							],
+							"MinutesUntilReady": 600,
+						},
+						{
+							"Id": "{{ModId}}_SunsetPlasterToFish",
+							"Triggers": [
+								{
+									"Id": "{{ModId}}_SunsetPlasterToFishInput",
+									"Trigger": "ItemPlacedInMachine",
+									"RequiredItemId": "(O){{ModId}}_SunsetMermaidScalePowder",
+									"RequiredCount": 5,
+									"Condition": "DAY_OF_MONTH 1 2 3"
+								},
+							],
+							"OutputItem": [
+								{
+									"Id": "{{ModId}}_SunsetPlasterToFishOutput",
+									"ItemId": "(O){{ModId}}_SunsetPlasterFish",
+									"MinStack": 1,
+								},
+							],
+							"MinutesUntilReady": 600,
+						},
+						{
+							"Id": "{{ModId}}_SunsetPlasterToShroom",
+							"Triggers": [
+								{
+									"Id": "{{ModId}}_SunsetPlasterToShroomInput",
+									"Trigger": "ItemPlacedInMachine",
+									"RequiredItemId": "(O){{ModId}}_SunsetMermaidScalePowder",
+									"RequiredCount": 5,
+									"Condition": "DAY_OF_MONTH 4 5 6"
+								},
+							],
+							"OutputItem": [
+								{
+									"Id": "{{ModId}}_SunsetPlasterToShroomOutput",
+									"ItemId": "(O){{ModId}}_SunsetPlasterShroom",
+									"MinStack": 1,
+								},
+							],
+							"MinutesUntilReady": 600,
+						},
+						{
+							"Id": "{{ModId}}_SunsetPlasterToMoon",
+							"Triggers": [
+								{
+									"Id": "{{ModId}}_SunsetPlasterToMoonInput",
+									"Trigger": "ItemPlacedInMachine",
+									"RequiredItemId": "(O){{ModId}}_SunsetMermaidScalePowder",
+									"RequiredCount": 5,
+									"Condition": "DAY_OF_MONTH 7 8 9"
+								},
+							],
+							"OutputItem": [
+								{
+									"Id": "{{ModId}}_SunsetPlasterToMoonOutput",
+									"ItemId": "(O){{ModId}}_SunsetPlasterMoon",
+									"MinStack": 1,
+								},
+							],
+							"MinutesUntilReady": 600,
+						},
+						{
+							"Id": "{{ModId}}_SunsetPlasterToKey",
+							"Triggers": [
+								{
+									"Id": "{{ModId}}_SunsetPlasterToKeyInput",
+									"Trigger": "ItemPlacedInMachine",
+									"RequiredItemId": "(O){{ModId}}_SunsetMermaidScalePowder",
+									"RequiredCount": 5,
+									"Condition": "DAY_OF_MONTH 10 11 12"
+								},
+							],
+							"OutputItem": [
+								{
+									"Id": "{{ModId}}_SunsetPlasterToKeyOutput",
+									"ItemId": "(O){{ModId}}_SunsetPlasterKey",
+									"MinStack": 1,
+								},
+							],
+							"MinutesUntilReady": 600,
+						},
+						{
+							"Id": "{{ModId}}_SunsetPlasterToStardrop",
+							"Triggers": [
+								{
+									"Id": "{{ModId}}_SunsetPlasterToStardropInput",
+									"Trigger": "ItemPlacedInMachine",
+									"RequiredItemId": "(O){{ModId}}_SunsetMermaidScalePowder",
+									"RequiredCount": 5,
+									"Condition": "DAY_OF_MONTH 13 14 15"
+								},
+							],
+							"OutputItem": [
+								{
+									"Id": "{{ModId}}_SunsetPlasterToStardropOutput",
+									"ItemId": "(O){{ModId}}_SunsetPlasterStardrop",
+									"MinStack": 1,
+								},
+							],
+							"MinutesUntilReady": 600,
+						},
+						{
+							"Id": "{{ModId}}_SunsetPlasterToMug",
+							"Triggers": [
+								{
+									"Id": "{{ModId}}_SunsetPlasterToMugInput",
+									"Trigger": "ItemPlacedInMachine",
+									"RequiredItemId": "(O){{ModId}}_SunsetMermaidScalePowder",
+									"RequiredCount": 5,
+									"Condition": "DAY_OF_MONTH 16 17 18"
+								},
+							],
+							"OutputItem": [
+								{
+									"Id": "{{ModId}}_SunsetPlasterToMugOutput",
+									"ItemId": "(O){{ModId}}_SunsetPlasterMug",
+									"MinStack": 1,
+								},
+							],
+							"MinutesUntilReady": 600,
+						},
+						{
+							"Id": "{{ModId}}_SunsetPlasterToClover",
+							"Triggers": [
+								{
+									"Id": "{{ModId}}_SunsetPlasterToCloverInput",
+									"Trigger": "ItemPlacedInMachine",
+									"RequiredItemId": "(O){{ModId}}_SunsetMermaidScalePowder",
+									"RequiredCount": 5,
+									"Condition": "DAY_OF_MONTH 19 20 21"
+								},
+							],
+							"OutputItem": [
+								{
+									"Id": "{{ModId}}_SunsetPlasterToCloverOutput",
+									"ItemId": "(O){{ModId}}_SunsetPlasterClover",
+									"MinStack": 1,
+								},
+							],
+							"MinutesUntilReady": 600,
+						},
+						{
+							"Id": "{{ModId}}_SunsetPlasterToDagger",
+							"Triggers": [
+								{
+									"Id": "{{ModId}}_SunsetPlasterToDaggerInput",
+									"Trigger": "ItemPlacedInMachine",
+									"RequiredItemId": "(O){{ModId}}_SunsetMermaidScalePowder",
+									"RequiredCount": 5,
+									"Condition": "DAY_OF_MONTH 22 23 24"
+								},
+							],
+							"OutputItem": [
+								{
+									"Id": "{{ModId}}_SunsetPlasterToDaggerOutput",
+									"ItemId": "(O){{ModId}}_SunsetPlasterDagger",
+									"MinStack": 1,
+								},
+							],
+							"MinutesUntilReady": 600,
+						},
+						{
+							"Id": "{{ModId}}_SunsetPlasterToNautilusShell",
+							"Triggers": [
+								{
+									"Id": "{{ModId}}_SunsetPlasterToNautilusShellInput",
+									"Trigger": "ItemPlacedInMachine",
+									"RequiredItemId": "(O){{ModId}}_SunsetMermaidScalePowder",
+									"RequiredCount": 5,
+									"Condition": "DAY_OF_MONTH 25 26"
+								},
+							],
+							"OutputItem": [
+								{
+									"Id": "{{ModId}}_SunsetPlasterToNautilusShellOutput",
+									"ItemId": "(O){{ModId}}_SunsetPlasterNautilusShell",
+									"MinStack": 1,
+								},
+							],
+							"MinutesUntilReady": 600,
+						},
+						{
+							"Id": "{{ModId}}_SunsetPlasterToVase",
+							"Triggers": [
+								{
+									"Id": "{{ModId}}_SunsetPlasterToVaseInput",
+									"Trigger": "ItemPlacedInMachine",
+									"RequiredItemId": "(O){{ModId}}_SunsetMermaidScalePowder",
+									"RequiredCount": 5,
+									"Condition": "DAY_OF_MONTH 27 28"
+								},
+							],
+							"OutputItem": [
+								{
+									"Id": "{{ModId}}_SunsetPlasterToVaseOutput",
+									"ItemId": "(O){{ModId}}_SunsetPlasterVase",
+									"MinStack": 1,
+								},
+							],
+							"MinutesUntilReady": 600,
+						},
+						{
+							"Id": "{{ModId}}_MossyPlasterToFish",
+							"Triggers": [
+								{
+									"Id": "{{ModId}}_MossyPlasterToFishInput",
+									"Trigger": "ItemPlacedInMachine",
+									"RequiredItemId": "(O){{ModId}}_MossyMermaidScalePowder",
+									"RequiredCount": 5,
+									"Condition": "DAY_OF_MONTH 1 2 3"
+								},
+							],
+							"OutputItem": [
+								{
+									"Id": "{{ModId}}_MossyPlasterToFishOutput",
+									"ItemId": "(O){{ModId}}_MossyPlasterFish",
+									"MinStack": 1,
+								},
+							],
+							"MinutesUntilReady": 600,
+						},
+						{
+							"Id": "{{ModId}}_MossyPlasterToShroom",
+							"Triggers": [
+								{
+									"Id": "{{ModId}}_MossyPlasterToShroomInput",
+									"Trigger": "ItemPlacedInMachine",
+									"RequiredItemId": "(O){{ModId}}_MossyMermaidScalePowder",
+									"RequiredCount": 5,
+									"Condition": "DAY_OF_MONTH 4 5 6"
+								},
+							],
+							"OutputItem": [
+								{
+									"Id": "{{ModId}}_MossyPlasterToShroomOutput",
+									"ItemId": "(O){{ModId}}_MossyPlasterShroom",
+									"MinStack": 1,
+								},
+							],
+							"MinutesUntilReady": 600,
+						},
+						{
+							"Id": "{{ModId}}_MossyPlasterToMoon",
+							"Triggers": [
+								{
+									"Id": "{{ModId}}_MossyPlasterToMoonInput",
+									"Trigger": "ItemPlacedInMachine",
+									"RequiredItemId": "(O){{ModId}}_MossyMermaidScalePowder",
+									"RequiredCount": 5,
+									"Condition": "DAY_OF_MONTH 7 8 9"
+								},
+							],
+							"OutputItem": [
+								{
+									"Id": "{{ModId}}_MossyPlasterToMoonOutput",
+									"ItemId": "(O){{ModId}}_MossyPlasterMoon",
+									"MinStack": 1,
+								},
+							],
+							"MinutesUntilReady": 600,
+						},
+						{
+							"Id": "{{ModId}}_MossyPlasterToKey",
+							"Triggers": [
+								{
+									"Id": "{{ModId}}_MossyPlasterToKeyInput",
+									"Trigger": "ItemPlacedInMachine",
+									"RequiredItemId": "(O){{ModId}}_MossyMermaidScalePowder",
+									"RequiredCount": 5,
+									"Condition": "DAY_OF_MONTH 10 11 12"
+								},
+							],
+							"OutputItem": [
+								{
+									"Id": "{{ModId}}_MossyPlasterToKeyOutput",
+									"ItemId": "(O){{ModId}}_MossyPlasterKey",
+									"MinStack": 1,
+								},
+							],
+							"MinutesUntilReady": 600,
+						},
+						{
+							"Id": "{{ModId}}_MossyPlasterToStardrop",
+							"Triggers": [
+								{
+									"Id": "{{ModId}}_MossyPlasterToStardropInput",
+									"Trigger": "ItemPlacedInMachine",
+									"RequiredItemId": "(O){{ModId}}_MossyMermaidScalePowder",
+									"RequiredCount": 5,
+									"Condition": "DAY_OF_MONTH 13 14 15"
+								},
+							],
+							"OutputItem": [
+								{
+									"Id": "{{ModId}}_MossyPlasterToStardropOutput",
+									"ItemId": "(O){{ModId}}_MossyPlasterStardrop",
+									"MinStack": 1,
+								},
+							],
+							"MinutesUntilReady": 600,
+						},
+						{
+							"Id": "{{ModId}}_MossyPlasterToMug",
+							"Triggers": [
+								{
+									"Id": "{{ModId}}_MossyPlasterToMugInput",
+									"Trigger": "ItemPlacedInMachine",
+									"RequiredItemId": "(O){{ModId}}_MossyMermaidScalePowder",
+									"RequiredCount": 5,
+									"Condition": "DAY_OF_MONTH 16 17 18"
+								},
+							],
+							"OutputItem": [
+								{
+									"Id": "{{ModId}}_MossyPlasterToMugOutput",
+									"ItemId": "(O){{ModId}}_MossyPlasterMug",
+									"MinStack": 1,
+								},
+							],
+							"MinutesUntilReady": 600,
+						},
+						{
+							"Id": "{{ModId}}_MossyPlasterToClover",
+							"Triggers": [
+								{
+									"Id": "{{ModId}}_MossyPlasterToCloverInput",
+									"Trigger": "ItemPlacedInMachine",
+									"RequiredItemId": "(O){{ModId}}_MossyMermaidScalePowder",
+									"RequiredCount": 5,
+									"Condition": "DAY_OF_MONTH 19 20 21"
+								},
+							],
+							"OutputItem": [
+								{
+									"Id": "{{ModId}}_MossyPlasterToCloverOutput",
+									"ItemId": "(O){{ModId}}_MossyPlasterClover",
+									"MinStack": 1,
+								},
+							],
+							"MinutesUntilReady": 600,
+						},
+						{
+							"Id": "{{ModId}}_MossyPlasterToDagger",
+							"Triggers": [
+								{
+									"Id": "{{ModId}}_MossyPlasterToDaggerInput",
+									"Trigger": "ItemPlacedInMachine",
+									"RequiredItemId": "(O){{ModId}}_MossyMermaidScalePowder",
+									"RequiredCount": 5,
+									"Condition": "DAY_OF_MONTH 22 23 24"
+								},
+							],
+							"OutputItem": [
+								{
+									"Id": "{{ModId}}_MossyPlasterToDaggerOutput",
+									"ItemId": "(O){{ModId}}_MossyPlasterDagger",
+									"MinStack": 1,
+								},
+							],
+							"MinutesUntilReady": 600,
+						},
+						{
+							"Id": "{{ModId}}_MossyPlasterToNautilusShell",
+							"Triggers": [
+								{
+									"Id": "{{ModId}}_MossyPlasterToNautilusShellInput",
+									"Trigger": "ItemPlacedInMachine",
+									"RequiredItemId": "(O){{ModId}}_MossyMermaidScalePowder",
+									"RequiredCount": 5,
+									"Condition": "DAY_OF_MONTH 25 26"
+								},
+							],
+							"OutputItem": [
+								{
+									"Id": "{{ModId}}_MossyPlasterToNautilusShellOutput",
+									"ItemId": "(O){{ModId}}_MossyPlasterNautilusShell",
+									"MinStack": 1,
+								},
+							],
+							"MinutesUntilReady": 600,
+						},
+						{
+							"Id": "{{ModId}}_MossyPlasterToVase",
+							"Triggers": [
+								{
+									"Id": "{{ModId}}_MossyPlasterToVaseInput",
+									"Trigger": "ItemPlacedInMachine",
+									"RequiredItemId": "(O){{ModId}}_MossyMermaidScalePowder",
+									"RequiredCount": 5,
+									"Condition": "DAY_OF_MONTH 27 28"
+								},
+							],
+							"OutputItem": [
+								{
+									"Id": "{{ModId}}_MossyPlasterToVaseOutput",
+									"ItemId": "(O){{ModId}}_MossyPlasterVase",
+									"MinStack": 1,
+								},
+							],
+							"MinutesUntilReady": 600,
+						},
+						{
+							"Id": "{{ModId}}_SummerPlasterToFish",
+							"Triggers": [
+								{
+									"Id": "{{ModId}}_SummerPlasterToFishInput",
+									"Trigger": "ItemPlacedInMachine",
+									"RequiredItemId": "(O){{ModId}}_SummerMermaidScalePowder",
+									"RequiredCount": 5,
+									"Condition": "DAY_OF_MONTH 1 2 3"
+								},
+							],
+							"OutputItem": [
+								{
+									"Id": "{{ModId}}_SummerPlasterToFishOutput",
+									"ItemId": "(O){{ModId}}_SummerPlasterFish",
+									"MinStack": 1,
+								},
+							],
+							"MinutesUntilReady": 600,
+						},
+						{
+							"Id": "{{ModId}}_SummerPlasterToShroom",
+							"Triggers": [
+								{
+									"Id": "{{ModId}}_SummerPlasterToShroomInput",
+									"Trigger": "ItemPlacedInMachine",
+									"RequiredItemId": "(O){{ModId}}_SummerMermaidScalePowder",
+									"RequiredCount": 5,
+									"Condition": "DAY_OF_MONTH 4 5 6"
+								},
+							],
+							"OutputItem": [
+								{
+									"Id": "{{ModId}}_SummerPlasterToShroomOutput",
+									"ItemId": "(O){{ModId}}_SummerPlasterShroom",
+									"MinStack": 1,
+								},
+							],
+							"MinutesUntilReady": 600,
+						},
+						{
+							"Id": "{{ModId}}_SummerPlasterToMoon",
+							"Triggers": [
+								{
+									"Id": "{{ModId}}_SummerPlasterToMoonInput",
+									"Trigger": "ItemPlacedInMachine",
+									"RequiredItemId": "(O){{ModId}}_SummerMermaidScalePowder",
+									"RequiredCount": 5,
+									"Condition": "DAY_OF_MONTH 7 8 9"
+								},
+							],
+							"OutputItem": [
+								{
+									"Id": "{{ModId}}_SummerPlasterToMoonOutput",
+									"ItemId": "(O){{ModId}}_SummerPlasterMoon",
+									"MinStack": 1,
+								},
+							],
+							"MinutesUntilReady": 600,
+						},
+						{
+							"Id": "{{ModId}}_SummerPlasterToKey",
+							"Triggers": [
+								{
+									"Id": "{{ModId}}_SummerPlasterToKeyInput",
+									"Trigger": "ItemPlacedInMachine",
+									"RequiredItemId": "(O){{ModId}}_SummerMermaidScalePowder",
+									"RequiredCount": 5,
+									"Condition": "DAY_OF_MONTH 10 11 12"
+								},
+							],
+							"OutputItem": [
+								{
+									"Id": "{{ModId}}_SummerPlasterToKeyOutput",
+									"ItemId": "(O){{ModId}}_SummerPlasterKey",
+									"MinStack": 1,
+								},
+							],
+							"MinutesUntilReady": 600,
+						},
+						{
+							"Id": "{{ModId}}_SummerPlasterToStardrop",
+							"Triggers": [
+								{
+									"Id": "{{ModId}}_SummerPlasterToStardropInput",
+									"Trigger": "ItemPlacedInMachine",
+									"RequiredItemId": "(O){{ModId}}_SummerMermaidScalePowder",
+									"RequiredCount": 5,
+									"Condition": "DAY_OF_MONTH 13 14 15"
+								},
+							],
+							"OutputItem": [
+								{
+									"Id": "{{ModId}}_SummerPlasterToStardropOutput",
+									"ItemId": "(O){{ModId}}_SummerPlasterStardrop",
+									"MinStack": 1,
+								},
+							],
+							"MinutesUntilReady": 600,
+						},
+						{
+							"Id": "{{ModId}}_SummerPlasterToMug",
+							"Triggers": [
+								{
+									"Id": "{{ModId}}_SummerPlasterToMugInput",
+									"Trigger": "ItemPlacedInMachine",
+									"RequiredItemId": "(O){{ModId}}_SummerMermaidScalePowder",
+									"RequiredCount": 5,
+									"Condition": "DAY_OF_MONTH 16 17 18"
+								},
+							],
+							"OutputItem": [
+								{
+									"Id": "{{ModId}}_SummerPlasterToMugOutput",
+									"ItemId": "(O){{ModId}}_SummerPlasterMug",
+									"MinStack": 1,
+								},
+							],
+							"MinutesUntilReady": 600,
+						},
+						{
+							"Id": "{{ModId}}_SummerPlasterToClover",
+							"Triggers": [
+								{
+									"Id": "{{ModId}}_SummerPlasterToCloverInput",
+									"Trigger": "ItemPlacedInMachine",
+									"RequiredItemId": "(O){{ModId}}_SummerMermaidScalePowder",
+									"RequiredCount": 5,
+									"Condition": "DAY_OF_MONTH 19 20 21"
+								},
+							],
+							"OutputItem": [
+								{
+									"Id": "{{ModId}}_SummerPlasterToCloverOutput",
+									"ItemId": "(O){{ModId}}_SummerPlasterClover",
+									"MinStack": 1,
+								},
+							],
+							"MinutesUntilReady": 600,
+						},
+						{
+							"Id": "{{ModId}}_SummerPlasterToDagger",
+							"Triggers": [
+								{
+									"Id": "{{ModId}}_SummerPlasterToDaggerInput",
+									"Trigger": "ItemPlacedInMachine",
+									"RequiredItemId": "(O){{ModId}}_SummerMermaidScalePowder",
+									"RequiredCount": 5,
+									"Condition": "DAY_OF_MONTH 22 23 24"
+								},
+							],
+							"OutputItem": [
+								{
+									"Id": "{{ModId}}_SummerPlasterToDaggerOutput",
+									"ItemId": "(O){{ModId}}_SummerPlasterDagger",
+									"MinStack": 1,
+								},
+							],
+							"MinutesUntilReady": 600,
+						},
+						{
+							"Id": "{{ModId}}_SummerPlasterToNautilusShell",
+							"Triggers": [
+								{
+									"Id": "{{ModId}}_SummerPlasterToNautilusShellInput",
+									"Trigger": "ItemPlacedInMachine",
+									"RequiredItemId": "(O){{ModId}}_SummerMermaidScalePowder",
+									"RequiredCount": 5,
+									"Condition": "DAY_OF_MONTH 25 26"
+								},
+							],
+							"OutputItem": [
+								{
+									"Id": "{{ModId}}_SummerPlasterToNautilusShellOutput",
+									"ItemId": "(O){{ModId}}_SummerPlasterNautilusShell",
+									"MinStack": 1,
+								},
+							],
+							"MinutesUntilReady": 600,
+						},
+						{
+							"Id": "{{ModId}}_SummerPlasterToVase",
+							"Triggers": [
+								{
+									"Id": "{{ModId}}_SummerPlasterToVaseInput",
+									"Trigger": "ItemPlacedInMachine",
+									"RequiredItemId": "(O){{ModId}}_SummerMermaidScalePowder",
+									"RequiredCount": 5,
+									"Condition": "DAY_OF_MONTH 27 28"
+								},
+							],
+							"OutputItem": [
+								{
+									"Id": "{{ModId}}_SummerPlasterToVaseOutput",
+									"ItemId": "(O){{ModId}}_SummerPlasterVase",
+									"MinStack": 1,
+								},
+							],
+							"MinutesUntilReady": 600,
+						},
+						{
+							"Id": "{{ModId}}_CharcoalPlasterToFish",
+							"Triggers": [
+								{
+									"Id": "{{ModId}}_CharcoalPlasterToFishInput",
+									"Trigger": "ItemPlacedInMachine",
+									"RequiredItemId": "(O){{ModId}}_CharcoalMermaidScalePowder",
+									"RequiredCount": 5,
+									"Condition": "DAY_OF_MONTH 1 2 3"
+								},
+							],
+							"OutputItem": [
+								{
+									"Id": "{{ModId}}_CharcoalPlasterToFishOutput",
+									"ItemId": "(O){{ModId}}_CharcoalPlasterFish",
+									"MinStack": 1,
+								},
+							],
+							"MinutesUntilReady": 600,
+						},
+						{
+							"Id": "{{ModId}}_CharcoalPlasterToShroom",
+							"Triggers": [
+								{
+									"Id": "{{ModId}}_CharcoalPlasterToShroomInput",
+									"Trigger": "ItemPlacedInMachine",
+									"RequiredItemId": "(O){{ModId}}_CharcoalMermaidScalePowder",
+									"RequiredCount": 5,
+									"Condition": "DAY_OF_MONTH 4 5 6"
+								},
+							],
+							"OutputItem": [
+								{
+									"Id": "{{ModId}}_CharcoalPlasterToShroomOutput",
+									"ItemId": "(O){{ModId}}_CharcoalPlasterShroom",
+									"MinStack": 1,
+								},
+							],
+							"MinutesUntilReady": 600,
+						},
+						{
+							"Id": "{{ModId}}_CharcoalPlasterToMoon",
+							"Triggers": [
+								{
+									"Id": "{{ModId}}_CharcoalPlasterToMoonInput",
+									"Trigger": "ItemPlacedInMachine",
+									"RequiredItemId": "(O){{ModId}}_CharcoalMermaidScalePowder",
+									"RequiredCount": 5,
+									"Condition": "DAY_OF_MONTH 7 8 9"
+								},
+							],
+							"OutputItem": [
+								{
+									"Id": "{{ModId}}_CharcoalPlasterToMoonOutput",
+									"ItemId": "(O){{ModId}}_CharcoalPlasterMoon",
+									"MinStack": 1,
+								},
+							],
+							"MinutesUntilReady": 600,
+						},
+						{
+							"Id": "{{ModId}}_CharcoalPlasterToKey",
+							"Triggers": [
+								{
+									"Id": "{{ModId}}_CharcoalPlasterToKeyInput",
+									"Trigger": "ItemPlacedInMachine",
+									"RequiredItemId": "(O){{ModId}}_CharcoalMermaidScalePowder",
+									"RequiredCount": 5,
+									"Condition": "DAY_OF_MONTH 10 11 12"
+								},
+							],
+							"OutputItem": [
+								{
+									"Id": "{{ModId}}_CharcoalPlasterToKeyOutput",
+									"ItemId": "(O){{ModId}}_CharcoalPlasterKey",
+									"MinStack": 1,
+								},
+							],
+							"MinutesUntilReady": 600,
+						},
+						{
+							"Id": "{{ModId}}_CharcoalPlasterToStardrop",
+							"Triggers": [
+								{
+									"Id": "{{ModId}}_CharcoalPlasterToStardropInput",
+									"Trigger": "ItemPlacedInMachine",
+									"RequiredItemId": "(O){{ModId}}_CharcoalMermaidScalePowder",
+									"RequiredCount": 5,
+									"Condition": "DAY_OF_MONTH 13 14 15"
+								},
+							],
+							"OutputItem": [
+								{
+									"Id": "{{ModId}}_CharcoalPlasterToStardropOutput",
+									"ItemId": "(O){{ModId}}_CharcoalPlasterStardrop",
+									"MinStack": 1,
+								},
+							],
+							"MinutesUntilReady": 600,
+						},
+						{
+							"Id": "{{ModId}}_CharcoalPlasterToMug",
+							"Triggers": [
+								{
+									"Id": "{{ModId}}_CharcoalPlasterToMugInput",
+									"Trigger": "ItemPlacedInMachine",
+									"RequiredItemId": "(O){{ModId}}_CharcoalMermaidScalePowder",
+									"RequiredCount": 5,
+									"Condition": "DAY_OF_MONTH 16 17 18"
+								},
+							],
+							"OutputItem": [
+								{
+									"Id": "{{ModId}}_CharcoalPlasterToMugOutput",
+									"ItemId": "(O){{ModId}}_CharcoalPlasterMug",
+									"MinStack": 1,
+								},
+							],
+							"MinutesUntilReady": 600,
+						},
+						{
+							"Id": "{{ModId}}_CharcoalPlasterToClover",
+							"Triggers": [
+								{
+									"Id": "{{ModId}}_CharcoalPlasterToCloverInput",
+									"Trigger": "ItemPlacedInMachine",
+									"RequiredItemId": "(O){{ModId}}_CharcoalMermaidScalePowder",
+									"RequiredCount": 5,
+									"Condition": "DAY_OF_MONTH 19 20 21"
+								},
+							],
+							"OutputItem": [
+								{
+									"Id": "{{ModId}}_CharcoalPlasterToCloverOutput",
+									"ItemId": "(O){{ModId}}_CharcoalPlasterClover",
+									"MinStack": 1,
+								},
+							],
+							"MinutesUntilReady": 600,
+						},
+						{
+							"Id": "{{ModId}}_CharcoalPlasterToDagger",
+							"Triggers": [
+								{
+									"Id": "{{ModId}}_CharcoalPlasterToDaggerInput",
+									"Trigger": "ItemPlacedInMachine",
+									"RequiredItemId": "(O){{ModId}}_CharcoalMermaidScalePowder",
+									"RequiredCount": 5,
+									"Condition": "DAY_OF_MONTH 22 23 24"
+								},
+							],
+							"OutputItem": [
+								{
+									"Id": "{{ModId}}_CharcoalPlasterToDaggerOutput",
+									"ItemId": "(O){{ModId}}_CharcoalPlasterDagger",
+									"MinStack": 1,
+								},
+							],
+							"MinutesUntilReady": 600,
+						},
+						{
+							"Id": "{{ModId}}_CharcoalPlasterToNautilusShell",
+							"Triggers": [
+								{
+									"Id": "{{ModId}}_CharcoalPlasterToNautilusShellInput",
+									"Trigger": "ItemPlacedInMachine",
+									"RequiredItemId": "(O){{ModId}}_CharcoalMermaidScalePowder",
+									"RequiredCount": 5,
+									"Condition": "DAY_OF_MONTH 25 26"
+								},
+							],
+							"OutputItem": [
+								{
+									"Id": "{{ModId}}_CharcoalPlasterToNautilusShellOutput",
+									"ItemId": "(O){{ModId}}_CharcoalPlasterNautilusShell",
+									"MinStack": 1,
+								},
+							],
+							"MinutesUntilReady": 600,
+						},
+						{
+							"Id": "{{ModId}}_CharcoalPlasterToVase",
+							"Triggers": [
+								{
+									"Id": "{{ModId}}_CharcoalPlasterToVaseInput",
+									"Trigger": "ItemPlacedInMachine",
+									"RequiredItemId": "(O){{ModId}}_CharcoalMermaidScalePowder",
+									"RequiredCount": 5,
+									"Condition": "DAY_OF_MONTH 27 28"
+								},
+							],
+							"OutputItem": [
+								{
+									"Id": "{{ModId}}_CharcoalPlasterToVaseOutput",
+									"ItemId": "(O){{ModId}}_CharcoalPlasterVase",
+									"MinStack": 1,
+								},
+							],
+							"MinutesUntilReady": 600,
+						},
+						{
+							"Id": "{{ModId}}_FrostPlasterToFish",
+							"Triggers": [
+								{
+									"Id": "{{ModId}}_FrostPlasterToFishInput",
+									"Trigger": "ItemPlacedInMachine",
+									"RequiredItemId": "(O){{ModId}}_FrostMermaidScalePowder",
+									"RequiredCount": 5,
+									"Condition": "DAY_OF_MONTH 1 2 3"
+								},
+							],
+							"OutputItem": [
+								{
+									"Id": "{{ModId}}_FrostPlasterToFishOutput",
+									"ItemId": "(O){{ModId}}_FrostPlasterFish",
+									"MinStack": 1,
+								},
+							],
+							"MinutesUntilReady": 600,
+						},
+						{
+							"Id": "{{ModId}}_FrostPlasterToShroom",
+							"Triggers": [
+								{
+									"Id": "{{ModId}}_FrostPlasterToShroomInput",
+									"Trigger": "ItemPlacedInMachine",
+									"RequiredItemId": "(O){{ModId}}_FrostMermaidScalePowder",
+									"RequiredCount": 5,
+									"Condition": "DAY_OF_MONTH 4 5 6"
+								},
+							],
+							"OutputItem": [
+								{
+									"Id": "{{ModId}}_FrostPlasterToShroomOutput",
+									"ItemId": "(O){{ModId}}_FrostPlasterShroom",
+									"MinStack": 1,
+								},
+							],
+							"MinutesUntilReady": 600,
+						},
+						{
+							"Id": "{{ModId}}_FrostPlasterToMoon",
+							"Triggers": [
+								{
+									"Id": "{{ModId}}_FrostPlasterToMoonInput",
+									"Trigger": "ItemPlacedInMachine",
+									"RequiredItemId": "(O){{ModId}}_FrostMermaidScalePowder",
+									"RequiredCount": 5,
+									"Condition": "DAY_OF_MONTH 7 8 9"
+								},
+							],
+							"OutputItem": [
+								{
+									"Id": "{{ModId}}_FrostPlasterToMoonOutput",
+									"ItemId": "(O){{ModId}}_FrostPlasterMoon",
+									"MinStack": 1,
+								},
+							],
+							"MinutesUntilReady": 600,
+						},
+						{
+							"Id": "{{ModId}}_FrostPlasterToKey",
+							"Triggers": [
+								{
+									"Id": "{{ModId}}_FrostPlasterToKeyInput",
+									"Trigger": "ItemPlacedInMachine",
+									"RequiredItemId": "(O){{ModId}}_FrostMermaidScalePowder",
+									"RequiredCount": 5,
+									"Condition": "DAY_OF_MONTH 10 11 12"
+								},
+							],
+							"OutputItem": [
+								{
+									"Id": "{{ModId}}_FrostPlasterToKeyOutput",
+									"ItemId": "(O){{ModId}}_FrostPlasterKey",
+									"MinStack": 1,
+								},
+							],
+							"MinutesUntilReady": 600,
+						},
+						{
+							"Id": "{{ModId}}_FrostPlasterToStardrop",
+							"Triggers": [
+								{
+									"Id": "{{ModId}}_FrostPlasterToStardropInput",
+									"Trigger": "ItemPlacedInMachine",
+									"RequiredItemId": "(O){{ModId}}_FrostMermaidScalePowder",
+									"RequiredCount": 5,
+									"Condition": "DAY_OF_MONTH 13 14 15"
+								},
+							],
+							"OutputItem": [
+								{
+									"Id": "{{ModId}}_FrostPlasterToStardropOutput",
+									"ItemId": "(O){{ModId}}_FrostPlasterStardrop",
+									"MinStack": 1,
+								},
+							],
+							"MinutesUntilReady": 600,
+						},
+						{
+							"Id": "{{ModId}}_FrostPlasterToMug",
+							"Triggers": [
+								{
+									"Id": "{{ModId}}_FrostPlasterToMugInput",
+									"Trigger": "ItemPlacedInMachine",
+									"RequiredItemId": "(O){{ModId}}_FrostMermaidScalePowder",
+									"RequiredCount": 5,
+									"Condition": "DAY_OF_MONTH 16 17 18"
+								},
+							],
+							"OutputItem": [
+								{
+									"Id": "{{ModId}}_FrostPlasterToMugOutput",
+									"ItemId": "(O){{ModId}}_FrostPlasterMug",
+									"MinStack": 1,
+								},
+							],
+							"MinutesUntilReady": 600,
+						},
+						{
+							"Id": "{{ModId}}_FrostPlasterToClover",
+							"Triggers": [
+								{
+									"Id": "{{ModId}}_FrostPlasterToCloverInput",
+									"Trigger": "ItemPlacedInMachine",
+									"RequiredItemId": "(O){{ModId}}_FrostMermaidScalePowder",
+									"RequiredCount": 5,
+									"Condition": "DAY_OF_MONTH 19 20 21"
+								},
+							],
+							"OutputItem": [
+								{
+									"Id": "{{ModId}}_FrostPlasterToCloverOutput",
+									"ItemId": "(O){{ModId}}_FrostPlasterClover",
+									"MinStack": 1,
+								},
+							],
+							"MinutesUntilReady": 600,
+						},
+						{
+							"Id": "{{ModId}}_FrostPlasterToDagger",
+							"Triggers": [
+								{
+									"Id": "{{ModId}}_FrostPlasterToDaggerInput",
+									"Trigger": "ItemPlacedInMachine",
+									"RequiredItemId": "(O){{ModId}}_FrostMermaidScalePowder",
+									"RequiredCount": 5,
+									"Condition": "DAY_OF_MONTH 22 23 24"
+								},
+							],
+							"OutputItem": [
+								{
+									"Id": "{{ModId}}_FrostPlasterToDaggerOutput",
+									"ItemId": "(O){{ModId}}_FrostPlasterDagger",
+									"MinStack": 1,
+								},
+							],
+							"MinutesUntilReady": 600,
+						},
+						{
+							"Id": "{{ModId}}_FrostPlasterToNautilusShell",
+							"Triggers": [
+								{
+									"Id": "{{ModId}}_FrostPlasterToNautilusShellInput",
+									"Trigger": "ItemPlacedInMachine",
+									"RequiredItemId": "(O){{ModId}}_FrostMermaidScalePowder",
+									"RequiredCount": 5,
+									"Condition": "DAY_OF_MONTH 25 26"
+								},
+							],
+							"OutputItem": [
+								{
+									"Id": "{{ModId}}_FrostPlasterToNautilusShellOutput",
+									"ItemId": "(O){{ModId}}_FrostPlasterNautilusShell",
+									"MinStack": 1,
+								},
+							],
+							"MinutesUntilReady": 600,
+						},
+						{
+							"Id": "{{ModId}}_FrostPlasterToVase",
+							"Triggers": [
+								{
+									"Id": "{{ModId}}_FrostPlasterToVaseInput",
+									"Trigger": "ItemPlacedInMachine",
+									"RequiredItemId": "(O){{ModId}}_FrostMermaidScalePowder",
+									"RequiredCount": 5,
+									"Condition": "DAY_OF_MONTH 27 28"
+								},
+							],
+							"OutputItem": [
+								{
+									"Id": "{{ModId}}_FrostPlasterToVaseOutput",
+									"ItemId": "(O){{ModId}}_FrostPlasterVase",
+									"MinStack": 1,
+								},
+							],
+							"MinutesUntilReady": 600,
+						},
+						{
+							"Id": "{{ModId}}_PowderGreenPlasterToFish",
+							"Triggers": [
+								{
+									"Id": "{{ModId}}_PowderGreenPlasterToFishInput",
+									"Trigger": "ItemPlacedInMachine",
+									"RequiredItemId": "(O){{ModId}}_PowderGreenPearlPowder",
+									"RequiredCount": 5,
+									"Condition": "DAY_OF_MONTH 1 2 3"
+								},
+							],
+							"OutputItem": [
+								{
+									"Id": "{{ModId}}_PowderGreenPlasterToFishOutput",
+									"ItemId": "(O){{ModId}}_PowderGreenPlasterFish",
+									"MinStack": 1,
+								},
+							],
+							"MinutesUntilReady": 600,
+						},
+						{
+							"Id": "{{ModId}}_PowderGreenPlasterToShroom",
+							"Triggers": [
+								{
+									"Id": "{{ModId}}_PowderGreenPlasterToShroomInput",
+									"Trigger": "ItemPlacedInMachine",
+									"RequiredItemId": "(O){{ModId}}_PowderGreenPearlPowder",
+									"RequiredCount": 5,
+									"Condition": "DAY_OF_MONTH 4 5 6"
+								},
+							],
+							"OutputItem": [
+								{
+									"Id": "{{ModId}}_PowderGreenPlasterToShroomOutput",
+									"ItemId": "(O){{ModId}}_PowderGreenPlasterShroom",
+									"MinStack": 1,
+								},
+							],
+							"MinutesUntilReady": 600,
+						},
+						{
+							"Id": "{{ModId}}_PowderGreenPlasterToMoon",
+							"Triggers": [
+								{
+									"Id": "{{ModId}}_PowderGreenPlasterToMoonInput",
+									"Trigger": "ItemPlacedInMachine",
+									"RequiredItemId": "(O){{ModId}}_PowderGreenPearlPowder",
+									"RequiredCount": 5,
+									"Condition": "DAY_OF_MONTH 7 8 9"
+								},
+							],
+							"OutputItem": [
+								{
+									"Id": "{{ModId}}_PowderGreenPlasterToMoonOutput",
+									"ItemId": "(O){{ModId}}_PowderGreenPlasterMoon",
+									"MinStack": 1,
+								},
+							],
+							"MinutesUntilReady": 600,
+						},
+						{
+							"Id": "{{ModId}}_PowderGreenPlasterToKey",
+							"Triggers": [
+								{
+									"Id": "{{ModId}}_PowderGreenPlasterToKeyInput",
+									"Trigger": "ItemPlacedInMachine",
+									"RequiredItemId": "(O){{ModId}}_PowderGreenPearlPowder",
+									"RequiredCount": 5,
+									"Condition": "DAY_OF_MONTH 10 11 12"
+								},
+							],
+							"OutputItem": [
+								{
+									"Id": "{{ModId}}_PowderGreenPlasterToKeyOutput",
+									"ItemId": "(O){{ModId}}_PowderGreenPlasterKey",
+									"MinStack": 1,
+								},
+							],
+							"MinutesUntilReady": 600,
+						},
+						{
+							"Id": "{{ModId}}_PowderGreenPlasterToStardrop",
+							"Triggers": [
+								{
+									"Id": "{{ModId}}_PowderGreenPlasterToStardropInput",
+									"Trigger": "ItemPlacedInMachine",
+									"RequiredItemId": "(O){{ModId}}_PowderGreenPearlPowder",
+									"RequiredCount": 5,
+									"Condition": "DAY_OF_MONTH 13 14 15"
+								},
+							],
+							"OutputItem": [
+								{
+									"Id": "{{ModId}}_PowderGreenPlasterToStardropOutput",
+									"ItemId": "(O){{ModId}}_PowderGreenPlasterStardrop",
+									"MinStack": 1,
+								},
+							],
+							"MinutesUntilReady": 600,
+						},
+						{
+							"Id": "{{ModId}}_PowderGreenPlasterToMug",
+							"Triggers": [
+								{
+									"Id": "{{ModId}}_PowderGreenPlasterToMugInput",
+									"Trigger": "ItemPlacedInMachine",
+									"RequiredItemId": "(O){{ModId}}_PowderGreenPearlPowder",
+									"RequiredCount": 5,
+									"Condition": "DAY_OF_MONTH 16 17 18"
+								},
+							],
+							"OutputItem": [
+								{
+									"Id": "{{ModId}}_PowderGreenPlasterToMugOutput",
+									"ItemId": "(O){{ModId}}_PowderGreenPlasterMug",
+									"MinStack": 1,
+								},
+							],
+							"MinutesUntilReady": 600,
+						},
+						{
+							"Id": "{{ModId}}_PowderGreenPlasterToClover",
+							"Triggers": [
+								{
+									"Id": "{{ModId}}_PowderGreenPlasterToCloverInput",
+									"Trigger": "ItemPlacedInMachine",
+									"RequiredItemId": "(O){{ModId}}_PowderGreenPearlPowder",
+									"RequiredCount": 5,
+									"Condition": "DAY_OF_MONTH 19 20 21"
+								},
+							],
+							"OutputItem": [
+								{
+									"Id": "{{ModId}}_PowderGreenPlasterToCloverOutput",
+									"ItemId": "(O){{ModId}}_PowderGreenPlasterClover",
+									"MinStack": 1,
+								},
+							],
+							"MinutesUntilReady": 600,
+						},
+						{
+							"Id": "{{ModId}}_PowderGreenPlasterToDagger",
+							"Triggers": [
+								{
+									"Id": "{{ModId}}_PowderGreenPlasterToDaggerInput",
+									"Trigger": "ItemPlacedInMachine",
+									"RequiredItemId": "(O){{ModId}}_PowderGreenPearlPowder",
+									"RequiredCount": 5,
+									"Condition": "DAY_OF_MONTH 22 23 24"
+								},
+							],
+							"OutputItem": [
+								{
+									"Id": "{{ModId}}_PowderGreenPlasterToDaggerOutput",
+									"ItemId": "(O){{ModId}}_PowderGreenPlasterDagger",
+									"MinStack": 1,
+								},
+							],
+							"MinutesUntilReady": 600,
+						},
+						{
+							"Id": "{{ModId}}_PowderGreenPlasterToNautilusShell",
+							"Triggers": [
+								{
+									"Id": "{{ModId}}_PowderGreenPlasterToNautilusShellInput",
+									"Trigger": "ItemPlacedInMachine",
+									"RequiredItemId": "(O){{ModId}}_PowderGreenPearlPowder",
+									"RequiredCount": 5,
+									"Condition": "DAY_OF_MONTH 25 26"
+								},
+							],
+							"OutputItem": [
+								{
+									"Id": "{{ModId}}_PowderGreenPlasterToNautilusShellOutput",
+									"ItemId": "(O){{ModId}}_PowderGreenPlasterNautilusShell",
+									"MinStack": 1,
+								},
+							],
+							"MinutesUntilReady": 600,
+						},
+						{
+							"Id": "{{ModId}}_PowderGreenPlasterToVase",
+							"Triggers": [
+								{
+									"Id": "{{ModId}}_PowderGreenPlasterToVaseInput",
+									"Trigger": "ItemPlacedInMachine",
+									"RequiredItemId": "(O){{ModId}}_PowderGreenPearlPowder",
+									"RequiredCount": 5,
+									"Condition": "DAY_OF_MONTH 27 28"
+								},
+							],
+							"OutputItem": [
+								{
+									"Id": "{{ModId}}_PowderGreenPlasterToVaseOutput",
+									"ItemId": "(O){{ModId}}_PowderGreenPlasterVase",
+									"MinStack": 1,
+								},
+							],
+							"MinutesUntilReady": 600,
+						},
+						{
+							"Id": "{{ModId}}_PowderBluePlasterToFish",
+							"Triggers": [
+								{
+									"Id": "{{ModId}}_PowderBluePlasterToFishInput",
+									"Trigger": "ItemPlacedInMachine",
+									"RequiredItemId": "(O){{ModId}}_PowderBluePearlPowder",
+									"RequiredCount": 5,
+									"Condition": "DAY_OF_MONTH 1 2 3"
+								},
+							],
+							"OutputItem": [
+								{
+									"Id": "{{ModId}}_PowderBluePlasterToFishOutput",
+									"ItemId": "(O){{ModId}}_PowderBluePlasterFish",
+									"MinStack": 1,
+								},
+							],
+							"MinutesUntilReady": 600,
+						},
+						{
+							"Id": "{{ModId}}_PowderBluePlasterToShroom",
+							"Triggers": [
+								{
+									"Id": "{{ModId}}_PowderBluePlasterToShroomInput",
+									"Trigger": "ItemPlacedInMachine",
+									"RequiredItemId": "(O){{ModId}}_PowderBluePearlPowder",
+									"RequiredCount": 5,
+									"Condition": "DAY_OF_MONTH 4 5 6"
+								},
+							],
+							"OutputItem": [
+								{
+									"Id": "{{ModId}}_PowderBluePlasterToShroomOutput",
+									"ItemId": "(O){{ModId}}_PowderBluePlasterShroom",
+									"MinStack": 1,
+								},
+							],
+							"MinutesUntilReady": 600,
+						},
+						{
+							"Id": "{{ModId}}_PowderBluePlasterToMoon",
+							"Triggers": [
+								{
+									"Id": "{{ModId}}_PowderBluePlasterToMoonInput",
+									"Trigger": "ItemPlacedInMachine",
+									"RequiredItemId": "(O){{ModId}}_PowderBluePearlPowder",
+									"RequiredCount": 5,
+									"Condition": "DAY_OF_MONTH 7 8 9"
+								},
+							],
+							"OutputItem": [
+								{
+									"Id": "{{ModId}}_PowderBluePlasterToMoonOutput",
+									"ItemId": "(O){{ModId}}_PowderBluePlasterMoon",
+									"MinStack": 1,
+								},
+							],
+							"MinutesUntilReady": 600,
+						},
+						{
+							"Id": "{{ModId}}_PowderBluePlasterToKey",
+							"Triggers": [
+								{
+									"Id": "{{ModId}}_PowderBluePlasterToKeyInput",
+									"Trigger": "ItemPlacedInMachine",
+									"RequiredItemId": "(O){{ModId}}_PowderBluePearlPowder",
+									"RequiredCount": 5,
+									"Condition": "DAY_OF_MONTH 10 11 12"
+								},
+							],
+							"OutputItem": [
+								{
+									"Id": "{{ModId}}_PowderBluePlasterToKeyOutput",
+									"ItemId": "(O){{ModId}}_PowderBluePlasterKey",
+									"MinStack": 1,
+								},
+							],
+							"MinutesUntilReady": 600,
+						},
+						{
+							"Id": "{{ModId}}_PowderBluePlasterToStardrop",
+							"Triggers": [
+								{
+									"Id": "{{ModId}}_PowderBluePlasterToStardropInput",
+									"Trigger": "ItemPlacedInMachine",
+									"RequiredItemId": "(O){{ModId}}_PowderBluePearlPowder",
+									"RequiredCount": 5,
+									"Condition": "DAY_OF_MONTH 13 14 15"
+								},
+							],
+							"OutputItem": [
+								{
+									"Id": "{{ModId}}_PowderBluePlasterToStardropOutput",
+									"ItemId": "(O){{ModId}}_PowderBluePlasterStardrop",
+									"MinStack": 1,
+								},
+							],
+							"MinutesUntilReady": 600,
+						},
+						{
+							"Id": "{{ModId}}_PowderBluePlasterToMug",
+							"Triggers": [
+								{
+									"Id": "{{ModId}}_PowderBluePlasterToMugInput",
+									"Trigger": "ItemPlacedInMachine",
+									"RequiredItemId": "(O){{ModId}}_PowderBluePearlPowder",
+									"RequiredCount": 5,
+									"Condition": "DAY_OF_MONTH 16 17 18"
+								},
+							],
+							"OutputItem": [
+								{
+									"Id": "{{ModId}}_PowderBluePlasterToMugOutput",
+									"ItemId": "(O){{ModId}}_PowderBluePlasterMug",
+									"MinStack": 1,
+								},
+							],
+							"MinutesUntilReady": 600,
+						},
+						{
+							"Id": "{{ModId}}_PowderBluePlasterToClover",
+							"Triggers": [
+								{
+									"Id": "{{ModId}}_PowderBluePlasterToCloverInput",
+									"Trigger": "ItemPlacedInMachine",
+									"RequiredItemId": "(O){{ModId}}_PowderBluePearlPowder",
+									"RequiredCount": 5,
+									"Condition": "DAY_OF_MONTH 19 20 21"
+								},
+							],
+							"OutputItem": [
+								{
+									"Id": "{{ModId}}_PowderBluePlasterToCloverOutput",
+									"ItemId": "(O){{ModId}}_PowderBluePlasterClover",
+									"MinStack": 1,
+								},
+							],
+							"MinutesUntilReady": 600,
+						},
+						{
+							"Id": "{{ModId}}_PowderBluePlasterToDagger",
+							"Triggers": [
+								{
+									"Id": "{{ModId}}_PowderBluePlasterToDaggerInput",
+									"Trigger": "ItemPlacedInMachine",
+									"RequiredItemId": "(O){{ModId}}_PowderBluePearlPowder",
+									"RequiredCount": 5,
+									"Condition": "DAY_OF_MONTH 22 23 24"
+								},
+							],
+							"OutputItem": [
+								{
+									"Id": "{{ModId}}_PowderBluePlasterToDaggerOutput",
+									"ItemId": "(O){{ModId}}_PowderBluePlasterDagger",
+									"MinStack": 1,
+								},
+							],
+							"MinutesUntilReady": 600,
+						},
+						{
+							"Id": "{{ModId}}_PowderBluePlasterToNautilusShell",
+							"Triggers": [
+								{
+									"Id": "{{ModId}}_PowderBluePlasterToNautilusShellInput",
+									"Trigger": "ItemPlacedInMachine",
+									"RequiredItemId": "(O){{ModId}}_PowderBluePearlPowder",
+									"RequiredCount": 5,
+									"Condition": "DAY_OF_MONTH 25 26"
+								},
+							],
+							"OutputItem": [
+								{
+									"Id": "{{ModId}}_PowderBluePlasterToNautilusShellOutput",
+									"ItemId": "(O){{ModId}}_PowderBluePlasterNautilusShell",
+									"MinStack": 1,
+								},
+							],
+							"MinutesUntilReady": 600,
+						},
+						{
+							"Id": "{{ModId}}_PowderBluePlasterToVase",
+							"Triggers": [
+								{
+									"Id": "{{ModId}}_PowderBluePlasterToVaseInput",
+									"Trigger": "ItemPlacedInMachine",
+									"RequiredItemId": "(O){{ModId}}_PowderBluePearlPowder",
+									"RequiredCount": 5,
+									"Condition": "DAY_OF_MONTH 27 28"
+								},
+							],
+							"OutputItem": [
+								{
+									"Id": "{{ModId}}_PowderBluePlasterToVaseOutput",
+									"ItemId": "(O){{ModId}}_PowderBluePlasterVase",
+									"MinStack": 1,
+								},
+							],
+							"MinutesUntilReady": 600,
+						},
+						{
+							"Id": "{{ModId}}_PowderOrangePlasterToFish",
+							"Triggers": [
+								{
+									"Id": "{{ModId}}_PowderOrangePlasterToFishInput",
+									"Trigger": "ItemPlacedInMachine",
+									"RequiredItemId": "(O){{ModId}}_PowderOrangePearlPowder",
+									"RequiredCount": 5,
+									"Condition": "DAY_OF_MONTH 1 2 3"
+								},
+							],
+							"OutputItem": [
+								{
+									"Id": "{{ModId}}_PowderOrangePlasterToFishOutput",
+									"ItemId": "(O){{ModId}}_PowderOrangePlasterFish",
+									"MinStack": 1,
+								},
+							],
+							"MinutesUntilReady": 600,
+						},
+						{
+							"Id": "{{ModId}}_PowderOrangePlasterToShroom",
+							"Triggers": [
+								{
+									"Id": "{{ModId}}_PowderOrangePlasterToShroomInput",
+									"Trigger": "ItemPlacedInMachine",
+									"RequiredItemId": "(O){{ModId}}_PowderOrangePearlPowder",
+									"RequiredCount": 5,
+									"Condition": "DAY_OF_MONTH 4 5 6"
+								},
+							],
+							"OutputItem": [
+								{
+									"Id": "{{ModId}}_PowderOrangePlasterToShroomOutput",
+									"ItemId": "(O){{ModId}}_PowderOrangePlasterShroom",
+									"MinStack": 1,
+								},
+							],
+							"MinutesUntilReady": 600,
+						},
+						{
+							"Id": "{{ModId}}_PowderOrangePlasterToMoon",
+							"Triggers": [
+								{
+									"Id": "{{ModId}}_PowderOrangePlasterToMoonInput",
+									"Trigger": "ItemPlacedInMachine",
+									"RequiredItemId": "(O){{ModId}}_PowderOrangePearlPowder",
+									"RequiredCount": 5,
+									"Condition": "DAY_OF_MONTH 7 8 9"
+								},
+							],
+							"OutputItem": [
+								{
+									"Id": "{{ModId}}_PowderOrangePlasterToMoonOutput",
+									"ItemId": "(O){{ModId}}_PowderOrangePlasterMoon",
+									"MinStack": 1,
+								},
+							],
+							"MinutesUntilReady": 600,
+						},
+						{
+							"Id": "{{ModId}}_PowderOrangePlasterToKey",
+							"Triggers": [
+								{
+									"Id": "{{ModId}}_PowderOrangePlasterToKeyInput",
+									"Trigger": "ItemPlacedInMachine",
+									"RequiredItemId": "(O){{ModId}}_PowderOrangePearlPowder",
+									"RequiredCount": 5,
+									"Condition": "DAY_OF_MONTH 10 11 12"
+								},
+							],
+							"OutputItem": [
+								{
+									"Id": "{{ModId}}_PowderOrangePlasterToKeyOutput",
+									"ItemId": "(O){{ModId}}_PowderOrangePlasterKey",
+									"MinStack": 1,
+								},
+							],
+							"MinutesUntilReady": 600,
+						},
+						{
+							"Id": "{{ModId}}_PowderOrangePlasterToStardrop",
+							"Triggers": [
+								{
+									"Id": "{{ModId}}_PowderOrangePlasterToStardropInput",
+									"Trigger": "ItemPlacedInMachine",
+									"RequiredItemId": "(O){{ModId}}_PowderOrangePearlPowder",
+									"RequiredCount": 5,
+									"Condition": "DAY_OF_MONTH 13 14 15"
+								},
+							],
+							"OutputItem": [
+								{
+									"Id": "{{ModId}}_PowderOrangePlasterToStardropOutput",
+									"ItemId": "(O){{ModId}}_PowderOrangePlasterStardrop",
+									"MinStack": 1,
+								},
+							],
+							"MinutesUntilReady": 600,
+						},
+						{
+							"Id": "{{ModId}}_PowderOrangePlasterToMug",
+							"Triggers": [
+								{
+									"Id": "{{ModId}}_PowderOrangePlasterToMugInput",
+									"Trigger": "ItemPlacedInMachine",
+									"RequiredItemId": "(O){{ModId}}_PowderOrangePearlPowder",
+									"RequiredCount": 5,
+									"Condition": "DAY_OF_MONTH 16 17 18"
+								},
+							],
+							"OutputItem": [
+								{
+									"Id": "{{ModId}}_PowderOrangePlasterToMugOutput",
+									"ItemId": "(O){{ModId}}_PowderOrangePlasterMug",
+									"MinStack": 1,
+								},
+							],
+							"MinutesUntilReady": 600,
+						},
+						{
+							"Id": "{{ModId}}_PowderOrangePlasterToClover",
+							"Triggers": [
+								{
+									"Id": "{{ModId}}_PowderOrangePlasterToCloverInput",
+									"Trigger": "ItemPlacedInMachine",
+									"RequiredItemId": "(O){{ModId}}_PowderOrangePearlPowder",
+									"RequiredCount": 5,
+									"Condition": "DAY_OF_MONTH 19 20 21"
+								},
+							],
+							"OutputItem": [
+								{
+									"Id": "{{ModId}}_PowderOrangePlasterToCloverOutput",
+									"ItemId": "(O){{ModId}}_PowderOrangePlasterClover",
+									"MinStack": 1,
+								},
+							],
+							"MinutesUntilReady": 600,
+						},
+						{
+							"Id": "{{ModId}}_PowderOrangePlasterToDagger",
+							"Triggers": [
+								{
+									"Id": "{{ModId}}_PowderOrangePlasterToDaggerInput",
+									"Trigger": "ItemPlacedInMachine",
+									"RequiredItemId": "(O){{ModId}}_PowderOrangePearlPowder",
+									"RequiredCount": 5,
+									"Condition": "DAY_OF_MONTH 22 23 24"
+								},
+							],
+							"OutputItem": [
+								{
+									"Id": "{{ModId}}_PowderOrangePlasterToDaggerOutput",
+									"ItemId": "(O){{ModId}}_PowderOrangePlasterDagger",
+									"MinStack": 1,
+								},
+							],
+							"MinutesUntilReady": 600,
+						},
+						{
+							"Id": "{{ModId}}_PowderOrangePlasterToNautilusShell",
+							"Triggers": [
+								{
+									"Id": "{{ModId}}_PowderOrangePlasterToNautilusShellInput",
+									"Trigger": "ItemPlacedInMachine",
+									"RequiredItemId": "(O){{ModId}}_PowderOrangePearlPowder",
+									"RequiredCount": 5,
+									"Condition": "DAY_OF_MONTH 25 26"
+								},
+							],
+							"OutputItem": [
+								{
+									"Id": "{{ModId}}_PowderOrangePlasterToNautilusShellOutput",
+									"ItemId": "(O){{ModId}}_PowderOrangePlasterNautilusShell",
+									"MinStack": 1,
+								},
+							],
+							"MinutesUntilReady": 600,
+						},
+						{
+							"Id": "{{ModId}}_PowderOrangePlasterToVase",
+							"Triggers": [
+								{
+									"Id": "{{ModId}}_PowderOrangePlasterToVaseInput",
+									"Trigger": "ItemPlacedInMachine",
+									"RequiredItemId": "(O){{ModId}}_PowderOrangePearlPowder",
+									"RequiredCount": 5,
+									"Condition": "DAY_OF_MONTH 27 28"
+								},
+							],
+							"OutputItem": [
+								{
+									"Id": "{{ModId}}_PowderOrangePlasterToVaseOutput",
+									"ItemId": "(O){{ModId}}_PowderOrangePlasterVase",
+									"MinStack": 1,
+								},
+							],
+							"MinutesUntilReady": 600,
+						},
+						{
+							"Id": "{{ModId}}_PowderPinkPlasterToFish",
+							"Triggers": [
+								{
+									"Id": "{{ModId}}_PowderPinkPlasterToFishInput",
+									"Trigger": "ItemPlacedInMachine",
+									"RequiredItemId": "(O){{ModId}}_PowderPinkPearlPowder",
+									"RequiredCount": 5,
+									"Condition": "DAY_OF_MONTH 1 2 3"
+								},
+							],
+							"OutputItem": [
+								{
+									"Id": "{{ModId}}_PowderPinkPlasterToFishOutput",
+									"ItemId": "(O){{ModId}}_PowderPinkPlasterFish",
+									"MinStack": 1,
+								},
+							],
+							"MinutesUntilReady": 600,
+						},
+						{
+							"Id": "{{ModId}}_PowderPinkPlasterToShroom",
+							"Triggers": [
+								{
+									"Id": "{{ModId}}_PowderPinkPlasterToShroomInput",
+									"Trigger": "ItemPlacedInMachine",
+									"RequiredItemId": "(O){{ModId}}_PowderPinkPearlPowder",
+									"RequiredCount": 5,
+									"Condition": "DAY_OF_MONTH 4 5 6"
+								},
+							],
+							"OutputItem": [
+								{
+									"Id": "{{ModId}}_PowderPinkPlasterToShroomOutput",
+									"ItemId": "(O){{ModId}}_PowderPinkPlasterShroom",
+									"MinStack": 1,
+								},
+							],
+							"MinutesUntilReady": 600,
+						},
+						{
+							"Id": "{{ModId}}_PowderPinkPlasterToMoon",
+							"Triggers": [
+								{
+									"Id": "{{ModId}}_PowderPinkPlasterToMoonInput",
+									"Trigger": "ItemPlacedInMachine",
+									"RequiredItemId": "(O){{ModId}}_PowderPinkPearlPowder",
+									"RequiredCount": 5,
+									"Condition": "DAY_OF_MONTH 7 8 9"
+								},
+							],
+							"OutputItem": [
+								{
+									"Id": "{{ModId}}_PowderPinkPlasterToMoonOutput",
+									"ItemId": "(O){{ModId}}_PowderPinkPlasterMoon",
+									"MinStack": 1,
+								},
+							],
+							"MinutesUntilReady": 600,
+						},
+						{
+							"Id": "{{ModId}}_PowderPinkPlasterToKey",
+							"Triggers": [
+								{
+									"Id": "{{ModId}}_PowderPinkPlasterToKeyInput",
+									"Trigger": "ItemPlacedInMachine",
+									"RequiredItemId": "(O){{ModId}}_PowderPinkPearlPowder",
+									"RequiredCount": 5,
+									"Condition": "DAY_OF_MONTH 10 11 12"
+								},
+							],
+							"OutputItem": [
+								{
+									"Id": "{{ModId}}_PowderPinkPlasterToKeyOutput",
+									"ItemId": "(O){{ModId}}_PowderPinkPlasterKey",
+									"MinStack": 1,
+								},
+							],
+							"MinutesUntilReady": 600,
+						},
+						{
+							"Id": "{{ModId}}_PowderPinkPlasterToStardrop",
+							"Triggers": [
+								{
+									"Id": "{{ModId}}_PowderPinkPlasterToStardropInput",
+									"Trigger": "ItemPlacedInMachine",
+									"RequiredItemId": "(O){{ModId}}_PowderPinkPearlPowder",
+									"RequiredCount": 5,
+									"Condition": "DAY_OF_MONTH 13 14 15"
+								},
+							],
+							"OutputItem": [
+								{
+									"Id": "{{ModId}}_PowderPinkPlasterToStardropOutput",
+									"ItemId": "(O){{ModId}}_PowderPinkPlasterStardrop",
+									"MinStack": 1,
+								},
+							],
+							"MinutesUntilReady": 600,
+						},
+						{
+							"Id": "{{ModId}}_PowderPinkPlasterToMug",
+							"Triggers": [
+								{
+									"Id": "{{ModId}}_PowderPinkPlasterToMugInput",
+									"Trigger": "ItemPlacedInMachine",
+									"RequiredItemId": "(O){{ModId}}_PowderPinkPearlPowder",
+									"RequiredCount": 5,
+									"Condition": "DAY_OF_MONTH 16 17 18"
+								},
+							],
+							"OutputItem": [
+								{
+									"Id": "{{ModId}}_PowderPinkPlasterToMugOutput",
+									"ItemId": "(O){{ModId}}_PowderPinkPlasterMug",
+									"MinStack": 1,
+								},
+							],
+							"MinutesUntilReady": 600,
+						},
+						{
+							"Id": "{{ModId}}_PowderPinkPlasterToClover",
+							"Triggers": [
+								{
+									"Id": "{{ModId}}_PowderPinkPlasterToCloverInput",
+									"Trigger": "ItemPlacedInMachine",
+									"RequiredItemId": "(O){{ModId}}_PowderPinkPearlPowder",
+									"RequiredCount": 5,
+									"Condition": "DAY_OF_MONTH 19 20 21"
+								},
+							],
+							"OutputItem": [
+								{
+									"Id": "{{ModId}}_PowderPinkPlasterToCloverOutput",
+									"ItemId": "(O){{ModId}}_PowderPinkPlasterClover",
+									"MinStack": 1,
+								},
+							],
+							"MinutesUntilReady": 600,
+						},
+						{
+							"Id": "{{ModId}}_PowderPinkPlasterToDagger",
+							"Triggers": [
+								{
+									"Id": "{{ModId}}_PowderPinkPlasterToDaggerInput",
+									"Trigger": "ItemPlacedInMachine",
+									"RequiredItemId": "(O){{ModId}}_PowderPinkPearlPowder",
+									"RequiredCount": 5,
+									"Condition": "DAY_OF_MONTH 22 23 24"
+								},
+							],
+							"OutputItem": [
+								{
+									"Id": "{{ModId}}_PowderPinkPlasterToDaggerOutput",
+									"ItemId": "(O){{ModId}}_PowderPinkPlasterDagger",
+									"MinStack": 1,
+								},
+							],
+							"MinutesUntilReady": 600,
+						},
+						{
+							"Id": "{{ModId}}_PowderPinkPlasterToNautilusShell",
+							"Triggers": [
+								{
+									"Id": "{{ModId}}_PowderPinkPlasterToNautilusShellInput",
+									"Trigger": "ItemPlacedInMachine",
+									"RequiredItemId": "(O){{ModId}}_PowderPinkPearlPowder",
+									"RequiredCount": 5,
+									"Condition": "DAY_OF_MONTH 25 26"
+								},
+							],
+							"OutputItem": [
+								{
+									"Id": "{{ModId}}_PowderPinkPlasterToNautilusShellOutput",
+									"ItemId": "(O){{ModId}}_PowderPinkPlasterNautilusShell",
+									"MinStack": 1,
+								},
+							],
+							"MinutesUntilReady": 600,
+						},
+						{
+							"Id": "{{ModId}}_PowderPinkPlasterToVase",
+							"Triggers": [
+								{
+									"Id": "{{ModId}}_PowderPinkPlasterToVaseInput",
+									"Trigger": "ItemPlacedInMachine",
+									"RequiredItemId": "(O){{ModId}}_PowderPinkPearlPowder",
+									"RequiredCount": 5,
+									"Condition": "DAY_OF_MONTH 27 28"
+								},
+							],
+							"OutputItem": [
+								{
+									"Id": "{{ModId}}_PowderPinkPlasterToVaseOutput",
+									"ItemId": "(O){{ModId}}_PowderPinkPlasterVase",
+									"MinStack": 1,
+								},
+							],
+							"MinutesUntilReady": 600,
+						},
+					],
+					"AdditionalConsumedItems": [
+						{
+							"ItemID": "(O){{ModId}}_LimestonePowder",
+							"RequiredCount": 1,
+						}
+					],
+				},
+			}
+		}
+	]
+}
